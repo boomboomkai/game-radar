@@ -68,3 +68,35 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add data.json games.json history.json mobile_prices.json android_top.json
           git diff --cached --quiet || (git commit -m "update data" && git push)
+
+  threads:                   # 第三段:有新的限免就發到 Threads(只用內建 Python,不裝第三方套件)
+    needs: commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write        # 要把「已發過」的清單存回專案
+    env:
+      THREADS_LIVE: "0"      # 0 = 只產生草稿(看 Actions 摘要頁);改成 "1" 才真的發文
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803   # v6
+        with:
+          ref: main          # 拿 commit 工作剛存好的最新 data.json
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1   # v6
+        with:
+          python-version: "3.12"
+      - name: 發 Threads
+        run: python threads_post.py
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      - name: 存回已發過的清單
+        if: always() && env.THREADS_LIVE == '1'
+        run: |
+          set -e
+          [ -f threads_posted.json ] || exit 0
+          git config user.name "game-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add threads_posted.json
+          git diff --cached --quiet && exit 0
+          git commit -m "threads: 記錄已發文"
+          for n in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
