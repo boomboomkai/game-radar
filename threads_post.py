@@ -3,7 +3,6 @@
 只用 Python 內建函式庫(不裝第三方套件),在 GitHub Actions 的 threads 工作裡執行。
 - THREADS_LIVE=1 才真的發文;其他情況只產生草稿(印在 Actions 的摘要頁),不發文也不記錄。
 - 已發過的遊戲記在 threads_posted.json,不會重複發。
-- 每篇發出後在底下留言 @meta.ai,請它介紹這款遊戲(置頂 API 不支援,要手動)。
 - 只發「現在就能領」的;跳過即將免費、已結束、台灣可能不適用(tw_warn,除非使用者把名稱加進 threads_approve.json)、DLC。
 """
 import json
@@ -78,10 +77,6 @@ def compose(item):
     return "\n".join(lines)[:500]
 
 
-def ask_meta_ai(item):
-    return f"@meta.ai 請用繁體中文簡單介紹這款遊戲《{item['title']}》（{item.get('platform', '')}），玩法和特色是什麼？"
-
-
 def api(method, path, token, **params):
     params["access_token"] = token
     data = urllib.parse.urlencode(params).encode()
@@ -108,16 +103,6 @@ def publish_container(token, creation):
             if attempt == 2:
                 raise
             time.sleep(20)
-
-
-def reply(token, post_id, text):
-    """在貼文底下留言。失敗不影響主貼文(主貼文已經發出去了)。"""
-    try:
-        creation = api("POST", "me/threads", token, media_type="TEXT", text=text, reply_to_id=post_id)["id"]
-        return publish_container(token, creation)
-    except RuntimeError as e:
-        print(f"  留言失敗(主貼文已發出):{e}")
-        return None
 
 
 def publish(token, item, text):
@@ -176,9 +161,8 @@ def post_all(todo, live, token, posted, now):
     done = 0
     for item in todo:
         text = compose(item)
-        ask = ask_meta_ai(item)
-        summary("```\n" + text + "\n```\n留言:" + ask + "\n")
-        print("-" * 40 + "\n" + text + "\n  └ 留言:" + ask)
+        summary("```\n" + text + "\n```\n")
+        print("-" * 40 + "\n" + text)
         if not live:
             continue
         if done >= MAX_PER_RUN:
@@ -188,11 +172,6 @@ def post_all(todo, live, token, posted, now):
         posted[key_of(item)] = {"title": item["title"], "post": post_id, "at": now.isoformat(timespec="seconds")}
         done += 1
         print(f"  已發出:{post_id}")
-        time.sleep(15)
-        reply_id = reply(token, post_id, ask)
-        if reply_id:
-            posted[key_of(item)]["reply"] = reply_id
-            print(f"  已留言:{reply_id}")
         time.sleep(30)
 
 
