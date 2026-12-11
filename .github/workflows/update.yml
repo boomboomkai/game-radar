@@ -76,7 +76,7 @@ jobs:
     permissions:
       contents: write        # 要把「已發過」的清單存回專案
     env:
-      THREADS_LIVE: "0"      # 0 = 只產生草稿(看 Actions 摘要頁);改成 "1" 才真的發文
+      THREADS_LIVE: "1"      # 0 = 只產生草稿(看 Actions 摘要頁);改成 "1" 才真的發文
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803   # v6
         with:
