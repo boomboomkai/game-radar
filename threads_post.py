@@ -71,8 +71,6 @@ def compose(item):
     desc = (item.get("desc") or "").strip()
     if desc.startswith("原價"):
         lines.append(f"💰 {desc}，現在 0 元")
-    if item.get("tw_warn"):
-        lines.append("⚠ Epic 台灣清單沒有這款，台灣帳號可能無法領取")
     lines.append(f"👉 領取：{item['url']}")
     lines.append("")
     lines.append(f"每天的限免、特價整理在遊戲偵查隊：{SITE}")
