@@ -152,8 +152,7 @@ def main():
     if token:
         me = api("GET", "me", token, fields="id,username")   # 先確認權杖還有效(只讀,不會發文)
         print(f"權杖有效,帳號:@{me.get('username')}")
-        summary(f"權杖有效,帳號:@{me.get('username')}
-")
+        summary(f"權杖有效,帳號:@{me.get('username')}\n")
 
     try:
         post_all(todo, live, token, posted, now)
