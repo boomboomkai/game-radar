@@ -4,7 +4,7 @@
 - THREADS_LIVE=1 才真的發文;其他情況只產生草稿(印在 Actions 的摘要頁),不發文也不記錄。
 - 已發過的遊戲記在 threads_posted.json,不會重複發。
 - 每篇發出後在底下留言 @meta.ai,請它介紹這款遊戲(置頂 API 不支援,要手動)。
-- 只發「現在就能領」的;跳過即將免費、已結束、台灣可能不適用(tw_warn)、DLC。
+- 只發「現在就能領」的;跳過即將免費、已結束、台灣可能不適用(tw_warn,除非使用者把名稱加進 threads_approve.json)、DLC。
 """
 import json
 import os
@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 API = "https://graph.threads.net/v1.0"
 SITE = "https://boomboomkai.github.io/game-radar/"
 POSTED_FILE = "threads_posted.json"
+APPROVE_FILE = "threads_approve.json"   # 使用者同意發的「台灣可能不適用」遊戲
 MAX_PER_RUN = 3          # 一次最多發幾篇,避免洗版
 TW = timezone(timedelta(hours=8))
 WEEK = "一二三四五六日"
@@ -37,8 +38,17 @@ def key_of(item):
     return (item.get("platform", "") + "|" + item.get("title", "")).strip().lower()
 
 
-def eligible(item, now):
-    if item.get("tw_warn"):
+def load_approved():
+    """台灣可能不適用的遊戲,要使用者點頭才發:把遊戲名稱加進 threads_approve.json。"""
+    try:
+        with open(APPROVE_FILE, encoding="utf-8") as f:
+            return {t.strip().lower() for t in json.load(f)}
+    except FileNotFoundError:
+        return set()
+
+
+def eligible(item, now, approved=frozenset()):
+    if item.get("tw_warn") and (item.get("title") or "").strip().lower() not in approved:
         return False
     title = item.get("title") or ""
     if not title or re.search(r"\(DLC\)|mystery game", title, re.I):
@@ -61,6 +71,8 @@ def compose(item):
     desc = (item.get("desc") or "").strip()
     if desc.startswith("原價"):
         lines.append(f"💰 {desc}，現在 0 元")
+    if item.get("tw_warn"):
+        lines.append("⚠ Epic 台灣清單沒有這款，台灣帳號可能無法領取")
     lines.append(f"👉 領取：{item['url']}")
     lines.append("")
     lines.append(f"每天的限免、特價整理在遊戲偵查隊：{SITE}")
@@ -143,7 +155,8 @@ def main():
     except FileNotFoundError:
         posted = {}
 
-    todo = [i for i in data.get("free", []) if eligible(i, now) and key_of(i) not in posted]
+    approved = load_approved()
+    todo = [i for i in data.get("free", []) if eligible(i, now, approved) and key_of(i) not in posted]
     print(f"{'正式發文' if live else '草稿模式'}:有 {len(todo)} 款新的限免")
     summary(f"## Threads {'發文' if live else '草稿(沒有真的發出去)'}:{len(todo)} 款\n")
 
