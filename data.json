@@ -166,6 +166,15 @@
  "deals": [
   {
    "platform": "Steam",
+   "title": "Mount & Blade II: Bannerlord",
+   "desc": "-60%  TWD 559(原價 1,399)",
+   "pct": 60,
+   "url": "https://store.steampowered.com/app/261550",
+   "appid": 261550,
+   "src": "steam"
+  },
+  {
+   "platform": "Steam",
    "title": "機戰傭兵™VI 境界天火™",
    "desc": "-50%  TWD 895(原價 1,790)",
    "pct": 50,
@@ -216,15 +225,6 @@
    "pct": 25,
    "url": "https://store.steampowered.com/app/1030300",
    "appid": 1030300,
-   "src": "steam"
-  },
-  {
-   "platform": "Steam",
-   "title": "紅衣少女- 山中鬼魅的傳說",
-   "desc": "-15%  TWD 278(原價 328)",
-   "pct": 15,
-   "url": "https://store.steampowered.com/app/2564100",
-   "appid": 2564100,
    "src": "steam"
   },
   {
@@ -516,6 +516,13 @@
  "news": [
   {
    "platform": "Nintendo",
+   "title": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+   "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
+   "date": "2026-12-11T09:15:00+00:00",
+   "src": "nintendo"
+  },
+  {
+   "platform": "Nintendo",
    "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
    "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
    "date": "2026-12-11T04:15:00+00:00",
@@ -561,13 +568,6 @@
    "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
    "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
    "date": "2026-12-11T02:35:00+00:00",
-   "src": "nintendo"
-  },
-  {
-   "platform": "Nintendo",
-   "title": "The Duskbloods And 'Limited Edition' Switch 2 Console Launch March 2027",
-   "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
-   "date": "2026-12-11T02:00:00+00:00",
    "src": "nintendo"
   },
   {
@@ -740,6 +740,13 @@
   },
   {
    "platform": "Steam",
+   "title": "Steam 限免遊戲《荒野雙蛟龍：槍手》經典西部射擊遊戲免費領取中 - 蘋果仁",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZmVVOTgxaFZ2WHRlSHNYUWgxbjBLRVlkd2VUVzdrWm9CdW1XTUk5ZkdJblBmV3ZTSUpPV3JWaldQSXUyUlJUTDdmZUHSAVJBVV95cUxQb3VVV3IxYnh4bl90Q0NyT2VoY3czT1BOYmRIQU9WN3l1bXJseWVGRy1fald5c0JsR0dGUjdLcF9KMTZRbkpSM3dRUnhZRF8tX0dn?oc=5",
+   "date": "2026-12-11T09:22:17+00:00",
+   "src": "steam_free_news"
+  },
+  {
+   "platform": "Steam",
    "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》限時免費化身賞金獵人挑戰傳奇亡命之徒 - 4Gamers",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0lKSmdHYUExSkV5RWtIRHRtUGhpRXFoUmxOQjNxSzhialJONFBPRWhrUTY3YllPTHRGS3daeUc5NzNCYVlsUDhBdFZLaVJTLUlnRnRHbE9xM0t0TUlWSXNWTUdEMEVzTnQ5Z1VHOFU0emNsN2lJNWtvUEltZkR6YU9PRzVqbzBNMWdtSlM4ZlI?oc=5",
    "date": "2026-12-11T07:41:15+00:00",
@@ -750,13 +757,6 @@
    "title": "Steam 限時免費送《荒野雙蛟龍：槍手》 領取後永久保留 - GameApps.hk",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGZKdF9mT3FRUEFOUUhqbGd1RTBoWUhKQzNyN2tBV2pLWTlBUW5mS0htYkhhcEc5UExodmxVWGJ3M2tCUXBqTUpDenc3YUphZS1tWmlBbUdXak8wMGlNV2NoeXlySlhqNWZueEV1RUZ2ZE1aT3NNVTE5Ml94MnQ1blRqeDlTbW5fYWZuNXhDMA?oc=5",
    "date": "2026-12-11T06:32:25+00:00",
-   "src": "steam_free_news"
-  },
-  {
-   "platform": "Steam",
-   "title": "Steam 限免遊戲《荒野雙蛟龍：槍手》經典西部射擊遊戲免費領取中 - 蘋果仁",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZmVVOTgxaFZ2WHRlSHNYUWgxbjBLRVlkd2VUVzdrWm9CdW1XTUk5ZkdJblBmV3ZTSUpPV3JWaldQSXUyUlJUTDdmZUHSAVJBVV95cUxQb3VVV3IxYnh4bl90Q0NyT2VoY3czT1BOYmRIQU9WN3l1bXJseWVGRy1fald5c0JsR0dGUjdLcF9KMTZRbkpSM3dRUnhZRF8tX0dn?oc=5",
-   "date": "2026-12-11T04:35:34+00:00",
    "src": "steam_free_news"
   },
   {
@@ -793,6 +793,13 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwMGFQcHYyQ1l0Qk1PdUxwaWNrVEg2RjN2UEhDOTVDLUtJVmo5YUlSU3loZUthNXM0MmtsVldrb2hIdHBlUDVUTUxHSnhkeGkzWFhQbW1mRmRMY1RqZk5yU2RmY0FvVTVoSVZv?oc=5",
    "date": "2026-12-10T01:39:22+00:00",
    "src": "steam_free_news"
+  },
+  {
+   "platform": "Steam",
+   "title": "Steam 限免遊戲《荒野雙蛟龍：槍手》經典西部射擊遊戲免費領取中 - 蘋果仁",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZmVVOTgxaFZ2WHRlSHNYUWgxbjBLRVlkd2VUVzdrWm9CdW1XTUk5ZkdJblBmV3ZTSUpPV3JWaldQSXUyUlJUTDdmZUHSAVJBVV95cUxQb3VVV3IxYnh4bl90Q0NyT2VoY3czT1BOYmRIQU9WN3l1bXJseWVGRy1fald5c0JsR0dGUjdLcF9KMTZRbkpSM3dRUnhZRF8tX0dn?oc=5",
+   "date": "2026-12-11T09:22:17+00:00",
+   "src": "steam_news"
   },
   {
    "platform": "Steam",
@@ -844,13 +851,6 @@
    "src": "steam_news"
   },
   {
-   "platform": "Steam",
-   "title": "《控制：共振》Steam 免費試玩版推出 1.5 版更新加入拍照模式與故事模式 - Ludens Media",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PR0lIbUVUUGRpazVqS2VXVE52bEdCNEM3YWJRc3oyeGEteUtmSnN4amtpSDluNU0tZXc3c0dva1g1Qk5VdnV2b0ZsNlBoU2piZjhKaE1iaE1yQWMzdGwtNmVja0o?oc=5",
-   "date": "2026-12-11T02:05:00+00:00",
-   "src": "steam_news"
-  },
-  {
    "platform": "Epic",
    "title": "《白銀之城》全新預告片登上The Game Awards 2026，全球預約人數突破3,500萬！ - Yahoo新聞",
    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPOHZxNU00QW0tOXM3UXBqWDl1NElhSTViY2lVaUd5V2F1Wkl6LVJwYThKTXNOcnVCcGhhYkQtTGV0MXBJcndBOHhjOWRJMVVCYnBRbUk5RHBxM3JGcHVQTXRsRXAya1dtQnE5OWRLQ01pQWFuaVFJdFY3X1hqdm5wLUNRc2JOOE1jb05BbHZfQTlJdnZneFRxd0pIVXlRYy1IY2ZfcjZrcnFvQmFfZHN2d0ZaaXJBNmNsRjlrN0otZU96Z2IydkJ6bjJsVS0tUGtiUXp2VkNHZWZvbTVzTmoxU3dvemtiYU5IcEhESkVZNjB0azFiR1pPSmlEdHhNRDQ4RGN6SHZ2VG5JcUZHMzJvbVhpcWJEd21KRHFlSGlQOWFtU0kwYmNXQVhXdUFfMEtMSXYzdkpzVjBvdnM5R0Y3TDBnbmphRTZzUFpLRHNlZHExTFQ0VE0tb0dXeUE4cXdKZ21pTFMwRTQxbEZ2NUtOMW52U21BY3JVU1hfQTI1Sl9VZWhQMXZMMzg3TnRRNFJFclJN?oc=5",
@@ -887,13 +887,6 @@
   },
   {
    "platform": "Epic",
-   "title": "Epic 2026假日免費遊戲開跑 《怒海戰記》豪華版限時免費 - GANK 電玩誌",
-   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPS3lMS3FiQ0VTRXVDaURRV3VpYmpSRW80Qk9jZThRU293Rzh0cFowa3JHaUhKSkUzZ3kzaTJvR3J3dkgtYWNfZF9iYnY4VzZDMVhBUXFUcXZwcEVLQUlRbFNWN2F2dXgwZ2JjYnNnN1k5TG1RbUFyTzFjRkJlR0lpT3NLdUpfcmhVWFZadzJ2V1R6UE5tUG1oNTg1Q3VEVzhjaFp6SzRuZHhCVnhJOXhkbm1reGtGNGtqdl9vVk5FTEx2bVpPR2dEOUlLWG56aHVHMTRfRl9UQkVKZXAyYlRGX1Q4bDVMVjZQeTJQQlMxenQ0Q3Q4NWJWaXdMcmZ6NkpkMkVmMFMwWWZNbDFWYkdDSFctSENRWmdTNmhTSlRQeVRjRjdySXZrZmFYcnBEVWtzRkQxSW55SjZNU0hzWW9fYlY3d1pweGJoWEQyLXk4QUV2R21MM1EzSG1OQVE5aXN4WDczaWN4UEEyckMxLUJoSg?oc=5",
-   "date": "2026-12-10T20:51:37+00:00",
-   "src": "epic_news"
-  },
-  {
-   "platform": "Epic",
    "title": "EGS年末聖誕限免開跑 《怒海戰記》豪華版一週限時免費領 - 4Gamers",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb3dSRUs2cFVkTFRwTi1yQXlEaC1nZHZLbE8teU05TlRuZF9qTUIzM09DX09CbHBERjc1SVVoU25sM0k1OWVTTEkySHMxdDZmRmg3YmZBZWV0LXJwZ3hQcTBrbklUOUg3Z1V5U1FsNll3eTdkVGJmeDdRNzRWZnZBaXNHeHNlTDBodkdrSzFsY25TcDFjV29iX0hYMzBUN1lNNEV6VF95aGgwNEdBdm1NQm5PRlFhRURqYkFOWVZiLW1HQV83S1BwRmctb0ltRWc4MVNvZQ?oc=5",
    "date": "2026-12-10T20:26:22+00:00",
@@ -904,6 +897,13 @@
    "title": "《Back Then》改為永久免費 失智作家解開家庭往事 - GameApps.hk",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82RjJZT3VrUVhVS1NjOFJZc3Fpb2hTaGJTVWpWSF9nVC04SFZnMHRIREUzdkFqSlhibjVLN2QxSjBjVzdvNDEyY1FWVXlRQ3hKRzhzd29FZl9seTAxSUNnR3lTTS13WEVtTTJLNVNhMS1RdHhSa0pj?oc=5",
    "date": "2026-12-10T15:13:26+00:00",
+   "src": "epic_news"
+  },
+  {
+   "platform": "Epic",
+   "title": "《超級槍彈辯駁2×2》下載版開放預購同步公開「數位豪華版應用程式」介紹影片- 遊戲新聞 - PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnpDaV94eGN3NmIzWkFrWUVBSzc3eUtOUWliNHpHWVF3NVpjN2piYWVLZUF4eG9ZRWVwWi1haldmQzNTSXIzUGs5RS1XSEFKeHgyYVppV0t3ODFGb1lFZU96VUMtbDdZcm1Zb19xTXNYWUVBUXJZd3VnNnM5bU1IQTVNTHg?oc=5",
+   "date": "2026-12-10T11:14:44+00:00",
    "src": "epic_news"
   },
   {
@@ -1078,6 +1078,62 @@
  "new": [
   {
    "platform": "Steam",
+   "title": "精靈守望",
+   "desc": "TWD 260",
+   "url": "https://store.steampowered.com/app/2630420",
+   "appid": 2630420,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "方塊機",
+   "desc": "TWD 69",
+   "url": "https://store.steampowered.com/app/4645990",
+   "appid": 4645990,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "养了个猫",
+   "desc": "TWD 28",
+   "url": "https://store.steampowered.com/app/5472620",
+   "appid": 5472620,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "Carrot Planet",
+   "desc": "TWD 148",
+   "url": "https://store.steampowered.com/app/5520870",
+   "appid": 5520870,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "Kisaragi",
+   "desc": "TWD 105",
+   "url": "https://store.steampowered.com/app/3728280",
+   "appid": 3728280,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "YomiChoice",
+   "desc": "TWD 115",
+   "url": "https://store.steampowered.com/app/5634890",
+   "appid": 5634890,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "The Peasants Are Coming!",
+   "desc": "TWD 124",
+   "url": "https://store.steampowered.com/app/5422140",
+   "appid": 5422140,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
    "title": "Sort The Pandas",
    "desc": "TWD 97",
    "url": "https://store.steampowered.com/app/5563250",
@@ -1178,62 +1234,6 @@
    "desc": "TWD 301",
    "url": "https://store.steampowered.com/app/5129730",
    "appid": 5129730,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Lambda Neros R",
-   "desc": "TWD 198",
-   "url": "https://store.steampowered.com/app/4466080",
-   "appid": 4466080,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Brave Old World: Tower of Cards",
-   "desc": "TWD 181",
-   "url": "https://store.steampowered.com/app/3994230",
-   "appid": 3994230,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Gorgeous Blocks",
-   "desc": "TWD 32",
-   "url": "https://store.steampowered.com/app/5644900",
-   "appid": 5644900,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "ARK Galaxy Wars",
-   "desc": "TWD 631",
-   "url": "https://store.steampowered.com/app/5524540",
-   "appid": 5524540,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Word War",
-   "desc": "TWD 77",
-   "url": "https://store.steampowered.com/app/5538160",
-   "appid": 5538160,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Unbelievaboom!",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/2023310",
-   "appid": 2023310,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "怪物農場",
-   "desc": "TWD 36",
-   "url": "https://store.steampowered.com/app/5252060",
-   "appid": 5252060,
    "src": "steam_new"
   },
   {
@@ -1486,70 +1486,6 @@
  "soon": [
   {
    "platform": "Steam",
-   "title": "醫者",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5608660",
-   "appid": 5608660,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "1985",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/3193700",
-   "appid": 3193700,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "九幽卷",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5423650",
-   "appid": 5423650,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "Golf Orbit",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5094770",
-   "appid": 5094770,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "Rest in Order: Cozy Tomb Tidy Up",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5433010",
-   "appid": 5433010,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "精靈守望",
-   "desc": "TWD 260",
-   "url": "https://store.steampowered.com/app/2630420",
-   "appid": 2630420,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "Pallas Prospect",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5127540",
-   "appid": 5127540,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "破煞吧，大师！",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5508150",
-   "appid": 5508150,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
    "title": "Unbox Super Card",
    "desc": "",
    "url": "https://store.steampowered.com/app/4966170",
@@ -1562,6 +1498,70 @@
    "desc": "",
    "url": "https://store.steampowered.com/app/5538620",
    "appid": 5538620,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "不可思议的魔塔",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5743530",
+   "appid": 5743530,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "Flightline: Airline Sim",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/4745300",
+   "appid": 4745300,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "窗景",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/2648940",
+   "appid": 2648940,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "DeCube",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5478190",
+   "appid": 5478190,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "DeCube - Supporter Pack",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5600250",
+   "appid": 5600250,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "Matchday: Player Career",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5058570",
+   "appid": 5058570,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "尋詞王國",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5536910",
+   "appid": 5536910,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "隔壁領主",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5433480",
+   "appid": 5433480,
    "src": "steam_soon"
   },
   {
@@ -2229,7 +2229,7 @@
    "platform": "Steam",
    "appid": 730,
    "title": "Counter-Strike 2",
-   "players": 615997,
+   "players": 620215,
    "peak": 1140053,
    "url": "https://store.steampowered.com/app/730",
    "src": "popular",
@@ -2239,7 +2239,7 @@
    "platform": "Steam",
    "appid": 570,
    "title": "Dota 2",
-   "players": 490038,
+   "players": 492115,
    "peak": 882344,
    "url": "https://store.steampowered.com/app/570",
    "src": "popular",
@@ -2249,7 +2249,7 @@
    "platform": "Steam",
    "appid": 578080,
    "title": "PUBG: BATTLEGROUNDS",
-   "players": 381793,
+   "players": 375058,
    "peak": 872265,
    "url": "https://store.steampowered.com/app/578080",
    "src": "popular",
@@ -2259,7 +2259,7 @@
    "platform": "Steam",
    "appid": 3419430,
    "title": "Bongo Cat",
-   "players": 200592,
+   "players": 201731,
    "peak": 213063,
    "url": "https://store.steampowered.com/app/3419430",
    "src": "popular",
@@ -2269,7 +2269,7 @@
    "platform": "Steam",
    "appid": 4262460,
    "title": "ROB RUN",
-   "players": 138789,
+   "players": 141954,
    "peak": 401595,
    "url": "https://store.steampowered.com/app/4262460",
    "src": "popular",
@@ -2277,21 +2277,21 @@
   },
   {
    "platform": "Steam",
-   "appid": 1172470,
-   "title": "《Apex 英雄》",
-   "players": 84737,
-   "peak": 220937,
-   "url": "https://store.steampowered.com/app/1172470",
+   "appid": 440,
+   "title": "Team Fortress 2",
+   "players": 83752,
+   "peak": 119006,
+   "url": "https://store.steampowered.com/app/440",
    "src": "popular",
    "rank": 6
   },
   {
    "platform": "Steam",
-   "appid": 440,
-   "title": "Team Fortress 2",
-   "players": 82572,
-   "peak": 119006,
-   "url": "https://store.steampowered.com/app/440",
+   "appid": 1172470,
+   "title": "《Apex 英雄》",
+   "players": 83472,
+   "peak": 220937,
+   "url": "https://store.steampowered.com/app/1172470",
    "src": "popular",
    "rank": 7
   },
@@ -2299,7 +2299,7 @@
    "platform": "Steam",
    "appid": 431960,
    "title": "Wallpaper Engine：桌布引擎",
-   "players": 77617,
+   "players": 79244,
    "peak": 104161,
    "url": "https://store.steampowered.com/app/431960",
    "src": "popular",
@@ -2309,7 +2309,7 @@
    "platform": "Steam",
    "appid": 230410,
    "title": "Warframe",
-   "players": 72861,
+   "players": 72835,
    "peak": 125283,
    "url": "https://store.steampowered.com/app/230410",
    "src": "popular",
@@ -2319,7 +2319,7 @@
    "platform": "Steam",
    "appid": 2868840,
    "title": "Slay the Spire 2",
-   "players": 67732,
+   "players": 67266,
    "peak": 115668,
    "url": "https://store.steampowered.com/app/2868840",
    "src": "popular",
@@ -2329,7 +2329,7 @@
    "platform": "Steam",
    "appid": 252490,
    "title": "Rust",
-   "players": 64493,
+   "players": 65770,
    "peak": 107826,
    "url": "https://store.steampowered.com/app/252490",
    "src": "popular",
@@ -2339,7 +2339,7 @@
    "platform": "Steam",
    "appid": 1973530,
    "title": "Limbus Company",
-   "players": 63736,
+   "players": 65250,
    "peak": 117823,
    "url": "https://store.steampowered.com/app/1973530",
    "src": "popular",
@@ -2349,7 +2349,7 @@
    "platform": "Steam",
    "appid": 3240220,
    "title": "Grand Theft Auto V 強化版",
-   "players": 61476,
+   "players": 62225,
    "peak": 102432,
    "url": "https://store.steampowered.com/app/3240220",
    "src": "popular",
@@ -2359,7 +2359,7 @@
    "platform": "Steam",
    "appid": 4150720,
    "title": "PUKEY GODDESS SHOT TRICK",
-   "players": 58456,
+   "players": 59690,
    "peak": 115332,
    "url": "https://store.steampowered.com/app/4150720",
    "src": "popular",
@@ -2369,7 +2369,7 @@
    "platform": "Steam",
    "appid": 3678970,
    "title": "TBH: 塔斯克巴·英雄",
-   "players": 55912,
+   "players": 56821,
    "peak": 63928,
    "url": "https://store.steampowered.com/app/3678970",
    "src": "popular",
@@ -2379,7 +2379,7 @@
    "platform": "Steam",
    "appid": 271590,
    "title": "Grand Theft Auto V 傳承版",
-   "players": 45153,
+   "players": 46766,
    "peak": 71878,
    "url": "https://store.steampowered.com/app/271590",
    "src": "popular",
@@ -2389,7 +2389,7 @@
    "platform": "Steam",
    "appid": 1938090,
    "title": "《決勝時刻®》",
-   "players": 44230,
+   "players": 44312,
    "peak": 77649,
    "url": "https://store.steampowered.com/app/1938090",
    "src": "popular",
@@ -2399,7 +2399,7 @@
    "platform": "Steam",
    "appid": 236390,
    "title": "War Thunder",
-   "players": 41426,
+   "players": 42533,
    "peak": 75130,
    "url": "https://store.steampowered.com/app/236390",
    "src": "popular",
@@ -2409,7 +2409,7 @@
    "platform": "Steam",
    "appid": 1091500,
    "title": "Cyberpunk 2077",
-   "players": 40659,
+   "players": 40947,
    "peak": 66350,
    "url": "https://store.steampowered.com/app/1091500",
    "src": "popular",
@@ -2419,7 +2419,7 @@
    "platform": "Steam",
    "appid": 1174180,
    "title": "Red Dead Redemption 2",
-   "players": 40145,
+   "players": 40551,
    "peak": 69163,
    "url": "https://store.steampowered.com/app/1174180",
    "src": "popular",
@@ -2429,7 +2429,7 @@
    "platform": "Steam",
    "appid": 413150,
    "title": "Stardew Valley",
-   "players": 35807,
+   "players": 35532,
    "peak": 63848,
    "url": "https://store.steampowered.com/app/413150",
    "src": "popular",
@@ -2439,7 +2439,7 @@
    "platform": "Steam",
    "appid": 438100,
    "title": "VRChat",
-   "players": 32665,
+   "players": 32470,
    "peak": 52360,
    "url": "https://store.steampowered.com/app/438100",
    "src": "popular",
@@ -2449,7 +2449,7 @@
    "platform": "Steam",
    "appid": 4115450,
    "title": "影之刃零",
-   "players": 31255,
+   "players": 31429,
    "peak": 67374,
    "url": "https://store.steampowered.com/app/4115450",
    "src": "popular",
@@ -2457,31 +2457,31 @@
   },
   {
    "platform": "Steam",
-   "appid": 359550,
-   "title": "《虹彩六號：圍攻行動》",
-   "players": 30178,
-   "peak": 76646,
-   "url": "https://store.steampowered.com/app/359550",
+   "appid": 4530370,
+   "title": "《Football Manager 27》",
+   "players": 31013,
+   "peak": 57740,
+   "url": "https://store.steampowered.com/app/4530370",
    "src": "popular",
    "rank": 24
   },
   {
    "platform": "Steam",
-   "appid": 381210,
-   "title": "Dead by Daylight",
-   "players": 29118,
-   "peak": 56873,
-   "url": "https://store.steampowered.com/app/381210",
+   "appid": 359550,
+   "title": "《虹彩六號：圍攻行動》",
+   "players": 29805,
+   "peak": 76646,
+   "url": "https://store.steampowered.com/app/359550",
    "src": "popular",
    "rank": 25
   },
   {
    "platform": "Steam",
-   "appid": 4530370,
-   "title": "《Football Manager 27》",
-   "players": 28724,
-   "peak": 57740,
-   "url": "https://store.steampowered.com/app/4530370",
+   "appid": 381210,
+   "title": "Dead by Daylight",
+   "players": 29140,
+   "peak": 56873,
+   "url": "https://store.steampowered.com/app/381210",
    "src": "popular",
    "rank": 26
   },
@@ -2489,7 +2489,7 @@
    "platform": "Steam",
    "appid": 2357570,
    "title": "《鬥陣特攻®》",
-   "players": 28356,
+   "players": 27297,
    "peak": 59297,
    "url": "https://store.steampowered.com/app/2357570",
    "src": "popular",
@@ -2499,7 +2499,7 @@
    "platform": "Steam",
    "appid": 322330,
    "title": "饑荒聯機版",
-   "players": 27391,
+   "players": 27118,
    "peak": 45517,
    "url": "https://store.steampowered.com/app/322330",
    "src": "popular",
@@ -2509,7 +2509,7 @@
    "platform": "Steam",
    "appid": 4348910,
    "title": "深空當鋪：可能是偷的 Probably Stolen",
-   "players": 25616,
+   "players": 25658,
    "peak": 40904,
    "url": "https://store.steampowered.com/app/4348910",
    "src": "popular",
@@ -2519,7 +2519,7 @@
    "platform": "Steam",
    "appid": 1623730,
    "title": "Palworld / 幻獸帕魯",
-   "players": 24992,
+   "players": 25299,
    "peak": 37868,
    "url": "https://store.steampowered.com/app/1623730",
    "src": "popular",
@@ -2527,21 +2527,21 @@
   },
   {
    "platform": "Steam",
-   "appid": 108600,
-   "title": "Project Zomboid",
-   "players": 24403,
-   "peak": 41050,
-   "url": "https://store.steampowered.com/app/108600",
+   "appid": 1366800,
+   "title": "Crosshair X",
+   "players": 24399,
+   "peak": 40681,
+   "url": "https://store.steampowered.com/app/1366800",
    "src": "popular",
    "rank": 31
   },
   {
    "platform": "Steam",
-   "appid": 1366800,
-   "title": "Crosshair X",
-   "players": 24277,
-   "peak": 40681,
-   "url": "https://store.steampowered.com/app/1366800",
+   "appid": 108600,
+   "title": "Project Zomboid",
+   "players": 24389,
+   "peak": 41050,
+   "url": "https://store.steampowered.com/app/108600",
    "src": "popular",
    "rank": 32
   },
@@ -2549,7 +2549,7 @@
    "platform": "Steam",
    "appid": 1203220,
    "title": "NARAKA: BLADEPOINT",
-   "players": 23981,
+   "players": 23839,
    "peak": 59146,
    "url": "https://store.steampowered.com/app/1203220",
    "src": "popular",
@@ -2559,7 +2559,7 @@
    "platform": "Steam",
    "appid": 394360,
    "title": "Hearts of Iron IV",
-   "players": 22861,
+   "players": 23676,
    "peak": 36154,
    "url": "https://store.steampowered.com/app/394360",
    "src": "popular",
@@ -2569,7 +2569,7 @@
    "platform": "Steam",
    "appid": 322170,
    "title": "Geometry Dash",
-   "players": 21980,
+   "players": 22528,
    "peak": 48863,
    "url": "https://store.steampowered.com/app/322170",
    "src": "popular",
@@ -2577,51 +2577,51 @@
   },
   {
    "platform": "Steam",
-   "appid": 294100,
-   "title": "RimWorld",
-   "players": 21370,
-   "peak": 30232,
-   "url": "https://store.steampowered.com/app/294100",
+   "appid": 250900,
+   "title": "The Binding of Isaac: Rebirth",
+   "players": 21843,
+   "peak": 35911,
+   "url": "https://store.steampowered.com/app/250900",
    "src": "popular",
    "rank": 36
   },
   {
    "platform": "Steam",
-   "appid": 553850,
-   "title": "HELLDIVERS™ 2",
-   "players": 21298,
-   "peak": 44713,
-   "url": "https://store.steampowered.com/app/553850",
+   "appid": 294100,
+   "title": "RimWorld",
+   "players": 21625,
+   "peak": 30232,
+   "url": "https://store.steampowered.com/app/294100",
    "src": "popular",
    "rank": 37
   },
   {
    "platform": "Steam",
-   "appid": 250900,
-   "title": "The Binding of Isaac: Rebirth",
-   "players": 21189,
-   "peak": 35911,
-   "url": "https://store.steampowered.com/app/250900",
+   "appid": 289070,
+   "title": "Sid Meier’s Civilization® VI",
+   "players": 21450,
+   "peak": 31622,
+   "url": "https://store.steampowered.com/app/289070",
    "src": "popular",
    "rank": 38
   },
   {
    "platform": "Steam",
-   "appid": 289070,
-   "title": "Sid Meier’s Civilization® VI",
-   "players": 21173,
-   "peak": 31622,
-   "url": "https://store.steampowered.com/app/289070",
+   "appid": 1030300,
+   "title": "Hollow Knight: Silksong",
+   "players": 21304,
+   "peak": 27847,
+   "url": "https://store.steampowered.com/app/1030300",
    "src": "popular",
    "rank": 39
   },
   {
    "platform": "Steam",
-   "appid": 1030300,
-   "title": "Hollow Knight: Silksong",
-   "players": 21072,
-   "peak": 27847,
-   "url": "https://store.steampowered.com/app/1030300",
+   "appid": 553850,
+   "title": "HELLDIVERS™ 2",
+   "players": 21113,
+   "peak": 44713,
+   "url": "https://store.steampowered.com/app/553850",
    "src": "popular",
    "rank": 40
   },
@@ -2629,7 +2629,7 @@
    "platform": "Steam",
    "appid": 261550,
    "title": "Mount & Blade II: Bannerlord",
-   "players": 20452,
+   "players": 20892,
    "peak": 30099,
    "url": "https://store.steampowered.com/app/261550",
    "src": "popular",
@@ -2639,7 +2639,7 @@
    "platform": "Steam",
    "appid": 4080220,
    "title": "EA SPORTS FC™ 27",
-   "players": 19473,
+   "players": 20725,
    "peak": 55204,
    "url": "https://store.steampowered.com/app/4080220",
    "src": "popular",
@@ -2649,7 +2649,7 @@
    "platform": "Steam",
    "appid": 105600,
    "title": "Terraria",
-   "players": 19207,
+   "players": 19170,
    "peak": 31866,
    "url": "https://store.steampowered.com/app/105600",
    "src": "popular",
@@ -2657,41 +2657,41 @@
   },
   {
    "platform": "Steam",
-   "appid": 1086940,
-   "title": "柏德之門3",
-   "players": 19013,
-   "peak": 37364,
-   "url": "https://store.steampowered.com/app/1086940",
+   "appid": 1808500,
+   "title": "ARC Raiders",
+   "players": 19114,
+   "peak": 45726,
+   "url": "https://store.steampowered.com/app/1808500",
    "src": "popular",
    "rank": 44
   },
   {
    "platform": "Steam",
-   "appid": 1808500,
-   "title": "ARC Raiders",
-   "players": 19001,
-   "peak": 45726,
-   "url": "https://store.steampowered.com/app/1808500",
+   "appid": 1086940,
+   "title": "柏德之門3",
+   "players": 18889,
+   "peak": 37364,
+   "url": "https://store.steampowered.com/app/1086940",
    "src": "popular",
    "rank": 45
   },
   {
    "platform": "Steam",
-   "appid": 1867240,
-   "title": "WARDOGS",
-   "players": 18668,
-   "peak": 43522,
-   "url": "https://store.steampowered.com/app/1867240",
+   "appid": 1905180,
+   "title": "OBS Studio",
+   "players": 18770,
+   "peak": 30216,
+   "url": "https://store.steampowered.com/app/1905180",
    "src": "popular",
    "rank": 46
   },
   {
    "platform": "Steam",
-   "appid": 1905180,
-   "title": "OBS Studio",
-   "players": 18349,
-   "peak": 30216,
-   "url": "https://store.steampowered.com/app/1905180",
+   "appid": 1867240,
+   "title": "WARDOGS",
+   "players": 18746,
+   "peak": 43522,
+   "url": "https://store.steampowered.com/app/1867240",
    "src": "popular",
    "rank": 47
   },
@@ -2699,7 +2699,7 @@
    "platform": "Steam",
    "appid": 4126040,
    "title": "伊莫",
-   "players": 18285,
+   "players": 18509,
    "peak": 33234,
    "url": "https://store.steampowered.com/app/4126040",
    "src": "popular",
@@ -3042,6 +3042,230 @@
    },
    "pct": 25,
    "desc": "-25%  TWD 76(原價 102)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 1738232,
+   "title": "偶像大師 星耀季節 - 劇情02 LUMINOUS·Azul篇套組",
+   "url": "https://store.steampowered.com/app/1738232",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1738232/header.jpg?t=1639004501",
+   "base": {
+    "id": 1046480,
+    "name": "偶像大師 星耀季節"
+   },
+   "pct": 25,
+   "desc": "-25%  TWD 667(原價 890)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2382762,
+   "title": "JOJO的奇妙冒險 群星之戰 重製版　DLC角色「U的奇蹟（透龍）」",
+   "url": "https://store.steampowered.com/app/2382762",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382762/header_tchinese.jpg?t=1705639151",
+   "base": {
+    "id": 1372110,
+    "name": "JOJO的奇妙冒險 群星之戰 重製版"
+   },
+   "pct": 30,
+   "desc": "-30%  TWD 119(原價 170)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 1979540,
+   "title": "支持者升級",
+   "url": "https://store.steampowered.com/app/1979540",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1979540/header.jpg?t=1716217878",
+   "base": {
+    "id": 867210,
+    "name": "Songs of Conquest"
+   },
+   "pct": 50,
+   "desc": "-50%  TWD 51(原價 102)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 3905440,
+   "title": "Infection Free Zone - Supporter Pack",
+   "url": "https://store.steampowered.com/app/3905440",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3905440/09c36e3c3bfdd188069d7cf955fe4b4214cc9e49/header.jpg?t=1791470359",
+   "base": {
+    "id": 1465460,
+    "name": "Infection Free Zone"
+   },
+   "pct": 20,
+   "desc": "-20%  TWD 150(原價 188)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2303601,
+   "title": "Not For Broadcast: The Timeloop",
+   "url": "https://store.steampowered.com/app/2303601",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303601/header.jpg?t=1725546412",
+   "base": {
+    "id": 1147550,
+    "name": "Not For Broadcast"
+   },
+   "pct": 60,
+   "desc": "-60%  TWD 68(原價 172)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 1330420,
+   "title": "Some Some Convenience Store / Adela After Story",
+   "url": "https://store.steampowered.com/app/1330420",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1330420/header.jpg?t=1697272178",
+   "base": {
+    "id": 1217390,
+    "name": "暧昧便利店"
+   },
+   "pct": 50,
+   "desc": "-50%  TWD 51(原價 102)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2399331,
+   "title": "東方夜雀食堂DLC5擴展包 - 月都&魔界",
+   "url": "https://store.steampowered.com/app/2399331",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399331/header.jpg?t=1714619504",
+   "base": {
+    "id": 1584090,
+    "name": "東方夜雀食堂 - Touhou Mystia's Izakaya"
+   },
+   "pct": 21,
+   "desc": "-21%  TWD 63(原價 80)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 352840,
+   "title": "One Way Heroics Plus",
+   "url": "https://store.steampowered.com/app/352840",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/352840/header.jpg?t=1691374172",
+   "base": {
+    "id": 266210,
+    "name": "One Way Heroics"
+   },
+   "pct": 70,
+   "desc": "-70%  TWD 62(原價 208)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 3030370,
+   "title": "The Outlast Trials - Exotica Pack",
+   "url": "https://store.steampowered.com/app/3030370",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030370/header.jpg?t=1744031110",
+   "base": {
+    "id": 1304930,
+    "name": "The Outlast Trials"
+   },
+   "pct": 70,
+   "desc": "-70%  TWD 98(原價 328)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2673390,
+   "title": "A Park Full of Cats: Haunted Ride",
+   "url": "https://store.steampowered.com/app/2673390",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2673390/header.jpg?t=1729025889",
+   "base": {
+    "id": 2610090,
+    "name": "A Park Full of Cats"
+   },
+   "pct": 50,
+   "desc": "-50%  TWD 33(原價 66)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 1315300,
+   "title": "Megaquarium: Freshwater Frenzy - Deluxe Expansion",
+   "url": "https://store.steampowered.com/app/1315300",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1315300/header.jpg?t=1768822266",
+   "base": {
+    "id": 600480,
+    "name": "Megaquarium"
+   },
+   "pct": 40,
+   "desc": "-40%  TWD 165(原價 275)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2191950,
+   "title": "東方夜雀食堂DLC3擴展包 - 命蓮寺&神靈廟",
+   "url": "https://store.steampowered.com/app/2191950",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191950/header.jpg?t=1711116955",
+   "base": {
+    "id": 1584090,
+    "name": "東方夜雀食堂 - Touhou Mystia's Izakaya"
+   },
+   "pct": 34,
+   "desc": "-34%  TWD 44(原價 67)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 1764300,
+   "title": "Kingdoms and Castles - Parks & Statues",
+   "url": "https://store.steampowered.com/app/1764300",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1764300/header.jpg?t=1686523677",
+   "base": {
+    "id": 569480,
+    "name": "Kingdoms and Castles"
+   },
+   "pct": 51,
+   "desc": "-51%  TWD 22(原價 45)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2199210,
+   "title": "Planet Zoo: Grasslands Animal Pack",
+   "url": "https://store.steampowered.com/app/2199210",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199210/header.jpg?t=1706277050",
+   "base": {
+    "id": 703080,
+    "name": "動物園之星"
+   },
+   "pct": 60,
+   "desc": "-60%  TWD 112(原價 281)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 2165590,
+   "title": "Deep Rock Galactic - Biohazard Pack",
+   "url": "https://store.steampowered.com/app/2165590",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165590/header.jpg?t=1740397885",
+   "base": {
+    "id": 548430,
+    "name": "Deep Rock Galactic"
+   },
+   "pct": 70,
+   "desc": "-70%  TWD 45(原價 152)"
+  },
+  {
+   "platform": "Steam",
+   "appid": 1283091,
+   "title": "Deep Rock Galactic - MegaCorp Pack",
+   "url": "https://store.steampowered.com/app/1283091",
+   "src": "dlc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283091/header.jpg?t=1740394697",
+   "base": {
+    "id": 548430,
+    "name": "Deep Rock Galactic"
+   },
+   "pct": 70,
+   "desc": "-70%  TWD 45(原價 152)"
   }
  ],
  "lows": [
@@ -3418,10 +3642,9 @@
    "src": "gamerpower"
   }
  ],
- "updated": "2026-12-11T09:26:28+00:00",
+ "updated": "2026-12-11T09:35:39+00:00",
  "errors": [
   "ios_news: RuntimeError: HTTP 503 [cloudflare] <!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" cont @ https://toucharcade.com/feed/",
-  "cheapshark_details: HTTP 404 [cloudflare] [] @ https://www.cheapshark.com/api/1.0/games(共 90 筆)",
-  "dlc: dlc 1738232: Throttled Steam 限流中或本次額度已用完(共 86 筆)"
+  "cheapshark_details: HTTP 404 [cloudflare] [] @ https://www.cheapshark.com/api/1.0/games(共 14 筆)"
  ]
 }
