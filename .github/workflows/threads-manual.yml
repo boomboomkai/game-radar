@@ -1,0 +1,22 @@
+name: threads-manual
+on:
+  workflow_dispatch:         # 只能手動觸發:發 threads_manual.json 裡的那一篇
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803   # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1   # v6
+        with:
+          python-version: "3.12"
+      - name: 發 Threads
+        run: python threads_manual.py
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
