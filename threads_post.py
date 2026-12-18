@@ -3,7 +3,8 @@
 只用 Python 內建函式庫(不裝第三方套件),在 GitHub Actions 的 threads 工作裡執行。
 - THREADS_LIVE=1 才真的發文;其他情況只產生草稿(印在 Actions 的摘要頁),不發文也不記錄。
 - 已發過的遊戲記在 threads_posted.json,不會重複發。
-- 只發「現在就能領」的;跳過即將免費、已結束、台灣可能不適用(tw_warn,除非使用者把名稱加進 threads_approve.json)、DLC。
+- 只發「現在就能領」的;跳過即將免費、已結束、台灣可能不適用(tw_warn)或第三方商店送的金鑰(常鎖地區)、DLC。
+  前兩種要使用者確認後,把名稱加進 threads_approve.json 才發。
 """
 import json
 import os
@@ -47,7 +48,9 @@ def load_approved():
 
 
 def eligible(item, now, approved=frozenset()):
-    if item.get("tw_warn") and (item.get("title") or "").strip().lower() not in approved:
+    # 第三方商店(例如 Fanatical)的金鑰常鎖地區,但來源資料不會寫(Breathedge 就是台灣不能啟用)
+    unsure = item.get("tw_warn") or "金鑰" in (item.get("note") or "")
+    if unsure and (item.get("title") or "").strip().lower() not in approved:
         return False
     title = item.get("title") or ""
     if not title or re.search(r"\(DLC\)|mystery game", title, re.I):

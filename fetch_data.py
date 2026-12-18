@@ -1278,7 +1278,7 @@ def fetch_game(appid):
     return g
 
 
-BLOCKLIST = Path(__file__).parent / "blocklist.json"     # 手動排除清單:{"titles": ["遊戲名稱"], "appids": [12345]}
+BLOCKLIST = Path(__file__).parent / "blocklist.json"     # 手動排除清單:{"titles": ["遊戲名稱"], "appids": [12345], "free_titles": ["只排除限免的遊戲名稱"]}
 
 
 def region_rule(new, games):
@@ -1286,10 +1286,11 @@ def region_rule(new, games):
     1. Epic 手機版的限免:iOS 版的 Epic 商店只開放歐盟與日本,台灣打不開,所以拿掉 iOS;
        只剩手機版(沒有 PC 版)的整筆排除(商店頁在台灣會顯示『未在你所在的地區開放』)。
     2. Steam 查不到台灣區商店頁的遊戲(下架、地區限制)。
-    3. 你自己放在 blocklist.json 的名稱或 Steam 編號。"""
+    3. 你自己放在 blocklist.json 的名稱或 Steam 編號;free_titles 只排除限免(贈送的金鑰台灣不能用,但商店正常販售)。"""
     block = load(BLOCKLIST, {})
     bt = {norm(t) for t in block.get("titles", [])}
     ba = {str(a) for a in block.get("appids", [])}
+    bf = {norm(t) for t in block.get("free_titles", [])}
     bad = games.get("bad", {})
 
     def blocked(t):
@@ -1300,6 +1301,8 @@ def region_rule(new, games):
         out = []
         for it in new[sec]:
             aid = str(it.get("appid") or "")
+            if sec == "free" and norm(it["title"]) in bf:
+                continue
             if blocked(it.get("title_en") or it["title"]) or blocked(it["title"]) or (aid and aid in ba):
                 continue
             if aid and ((aid in bad and aid not in games["apps"]) or (games["apps"].get(aid) or {}).get("nostore")):
