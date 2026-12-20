@@ -2,37 +2,48 @@
  "free": [
   {
    "platform": "Epic",
-   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-   "title": "Mystery Game 5 - Holiday Sale 2026",
-   "title_en": "Mystery Game 5 - Holiday Sale 2026",
-   "blurb": "Mystery Game 5 - Holiday Sale 2026",
-   "status": "next",
+   "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+   "title": "Graveyard Keeper",
+   "title_en": "Graveyard Keeper",
+   "blurb": "Graveyard Keeper",
+   "status": "now",
    "start": "2026-12-20T16:00:00.000Z",
    "end": "2026-12-21T16:00:00.000Z",
    "desc": "",
-   "url": "https://store.epicgames.com/zh-Hant/p/[]",
-   "src": "epic",
-   "appid": 0,
-   "steam": "none",
-   "prices": []
-  },
-  {
-   "platform": "Epic",
-   "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-   "title": "1000xRESIST",
-   "title_en": "1000xRESIST",
-   "blurb": "1000xRESIST",
-   "status": "now",
-   "start": "2026-12-19T16:00:00.000Z",
-   "end": "2026-12-20T16:00:00.000Z",
-   "desc": "",
-   "url": "https://store.epicgames.com/zh-Hant/p/1000xresist-fd0537",
+   "url": "https://store.epicgames.com/zh-Hant/p/graveyard-keeper-fa5116",
    "src": "epic",
    "platforms": [
     "PC",
     "Epic"
    ],
-   "appid": 1675830,
+   "appid": 599140,
+   "prices": [
+    {
+     "store": "iOS",
+     "twd": 320.0,
+     "url": "https://apps.apple.com/tw/app/graveyard-keeper/id1461238719?uo=4"
+    },
+    {
+     "store": "Android",
+     "twd": 290.0,
+     "url": "https://play.google.com/store/apps/details?id=com.tinybuild.graveyardkeeper"
+    }
+   ]
+  },
+  {
+   "platform": "Epic",
+   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "Mystery Game 6 - Holiday Sale 2026",
+   "title_en": "Mystery Game 6 - Holiday Sale 2026",
+   "blurb": "Mystery Game 6 - Holiday Sale 2026",
+   "status": "next",
+   "start": "2026-12-21T16:00:00.000Z",
+   "end": "2026-12-22T16:00:00.000Z",
+   "desc": "",
+   "url": "https://store.epicgames.com/zh-Hant/p/[]",
+   "src": "epic",
+   "appid": 0,
+   "steam": "none",
    "prices": []
   },
   {
@@ -49,24 +60,6 @@
    "note": "",
    "blurb": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
    "src": "gamerpower"
-  },
-  {
-   "platform": "Steam",
-   "platforms": [
-    "PC",
-    "Steam"
-   ],
-   "title": "Vampire Party",
-   "status": "now",
-   "end": "2026-12-20T23:59:00Z",
-   "desc": "原價 US$1.99",
-   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-   "note": "",
-   "blurb": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-   "src": "gamerpower",
-   "appid": 5711280,
-   "prices": []
   },
   {
    "platform": "GOG",
@@ -184,17 +177,6 @@
   },
   {
    "platform": "Steam",
-   "appid": 222621,
-   "title": "The Holiday Express (DLC)",
-   "status": "now",
-   "desc": "原價 NT$ 208.00",
-   "url": "https://store.steampowered.com/app/222621",
-   "src": "steam_ftk",
-   "dlc": true,
-   "prices": []
-  },
-  {
-   "platform": "Steam",
    "appid": 4680240,
    "title": "Train Sim World® 7: Metrolink Holiday Train Pack (DLC)",
    "status": "now",
@@ -203,25 +185,36 @@
    "src": "steam_ftk",
    "dlc": true,
    "prices": []
+  },
+  {
+   "platform": "Steam",
+   "appid": 222621,
+   "title": "The Holiday Express (DLC)",
+   "status": "now",
+   "desc": "原價 NT$ 208.00",
+   "url": "https://store.steampowered.com/app/222621",
+   "src": "steam_ftk",
+   "dlc": true,
+   "prices": []
   }
  ],
  "deals": [
   {
    "platform": "Steam",
-   "title": "Red Dead Redemption 2",
-   "desc": "-75%  TWD 447(原價 1,790)",
-   "pct": 75,
-   "url": "https://store.steampowered.com/app/1174180",
-   "appid": 1174180,
+   "title": "雙人成行",
+   "desc": "-80%  TWD 219(原價 1,099)",
+   "pct": 80,
+   "url": "https://store.steampowered.com/app/1426210",
+   "appid": 1426210,
    "src": "steam"
   },
   {
    "platform": "Steam",
-   "title": "Kingdom Come: Deliverance II",
-   "desc": "-70%  TWD 526(原價 1,755)",
+   "title": "Cyberpunk 2077",
+   "desc": "-70%  TWD 479(原價 1,599)",
    "pct": 70,
-   "url": "https://store.steampowered.com/app/1771300",
-   "appid": 1771300,
+   "url": "https://store.steampowered.com/app/1091500",
+   "appid": 1091500,
    "src": "steam"
   },
   {
@@ -240,6 +233,15 @@
    "pct": 50,
    "url": "https://store.steampowered.com/app/3240220",
    "appid": 3240220,
+   "src": "steam"
+  },
+  {
+   "platform": "Steam",
+   "title": "雙影奇境",
+   "desc": "-40%  TWD 899(原價 1,499)",
+   "pct": 40,
+   "url": "https://store.steampowered.com/app/2001120",
+   "appid": 2001120,
    "src": "steam"
   },
   {
@@ -262,15 +264,6 @@
   },
   {
    "platform": "Steam",
-   "title": "空戰奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
-   "desc": "-30%  TWD 1,393(原價 1,990)",
-   "pct": 30,
-   "url": "https://store.steampowered.com/app/2288340",
-   "appid": 2288340,
-   "src": "steam"
-  },
-  {
-   "platform": "Steam",
    "title": "黑神話：悟空",
    "desc": "-30%  TWD 896(原價 1,280)",
    "pct": 30,
@@ -280,20 +273,20 @@
   },
   {
    "platform": "Steam",
+   "title": "空戰奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
+   "desc": "-30%  TWD 1,393(原價 1,990)",
+   "pct": 30,
+   "url": "https://store.steampowered.com/app/2288340",
+   "appid": 2288340,
+   "src": "steam"
+  },
+  {
+   "platform": "Steam",
    "title": "光與影：33號遠征隊",
    "desc": "-30%  TWD 691(原價 988)",
    "pct": 30,
    "url": "https://store.steampowered.com/app/1903340",
    "appid": 1903340,
-   "src": "steam"
-  },
-  {
-   "platform": "Steam",
-   "title": "Forza Horizon 6",
-   "desc": "-25%  TWD 1,492(原價 1,990)",
-   "pct": 25,
-   "url": "https://store.steampowered.com/app/2483190",
-   "appid": 2483190,
    "src": "steam"
   },
   {
@@ -454,18 +447,18 @@
   },
   {
    "platform": "iOS",
-   "title": "Street Fighter IV CE",
-   "url": "https://apps.apple.com/tw/app/street-fighter-iv-ce/id1239299402?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/b7/9d/37b79d48-f250-0a7a-b93e-e840975c4694/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+   "title": "遊戲發展國++",
+   "url": "https://apps.apple.com/tw/app/%E9%81%8A%E6%88%B2%E7%99%BC%E5%B1%95%E5%9C%8B/id396085661?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/e9/94/2c/e9942c4e-1411-c270-16ff-afba1061763f/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
    "square": true,
-   "age": 12,
+   "age": 0,
    "genres": [
-    "休閒",
-    "動作"
+    "策略",
+    "模擬"
    ],
-   "blurb": "A new warrior has entered the ring! Take control of 32 world warriors and test your mettle against players from around the world. Street Fighter IV: Champion Edition perfects the winning gameplay formula by offering higher resolution graphics, three new characters (Rose, Juri and Elena) wide screen ",
-   "pct": 82,
-   "desc": "-82%  TWD 30(原價 170)",
+   "blurb": "經營一家遊戲公司，達成百萬人氣。 這是大幅強化後的升級版，新增了在自己公司內部開發遊戲機的功能以及轉職系統。 找尋優秀職員並對他們進行培養吧。 培養公司職員後，可開發的遊戲種類和內容會變多。尋找出人氣組合，在新型主機上進行發售吧！不僅如此，程式員及音樂製作等與遊戲相關的職業系統也將登場。 成為遊戲界的霸者吧。 ---- KAIROSOFT旗下的其他模擬遊戲情報可連線至Kairo公園查看喔！ http://kairopark.jp https://twitter.com/kairokun2010",
+   "pct": 80,
+   "desc": "-80%  TWD 30(原價 150)",
    "src": "ios_deals"
   },
   {
@@ -480,22 +473,6 @@
     "策略"
    ],
    "blurb": "威猛全能的巫師威之難回來了！開啟一趟史詩之旅，召集他的軍隊，完成他的陰謀計劃…木哈哈哈。讓整個王國知道誰才是真正的頭目！奮力向前，征服新的領地，還有那些不錯的舊領地。在這款幽默史詩的經典塔防遊戲中，直面強大敵人的帝國，對抗超威的頭目！ 遊戲特色 - 22種具有特殊技能與力量的新防禦塔。 - 選擇防禦塔武器，組合成超強破壞力的裝備，阻止敵人進攻！ - 三個大陸上的42個挑戰關卡，已準備好等你來！ - 17個強大的英雄，毫不猶豫聽候你的調遣。 - 超過60種死敵來測驗你的智慧與戰術技巧。 - 在最傳奇的頭目戰鬥中，打敗17位威武的魔王，包圍你的王國！ - 新的能力與援軍，助你殲滅敵人。 - 10多",
-   "pct": 80,
-   "desc": "-80%  TWD 30(原價 150)",
-   "src": "ios_deals"
-  },
-  {
-   "platform": "iOS",
-   "title": "遊戲發展國++",
-   "url": "https://apps.apple.com/tw/app/%E9%81%8A%E6%88%B2%E7%99%BC%E5%B1%95%E5%9C%8B/id396085661?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/e9/94/2c/e9942c4e-1411-c270-16ff-afba1061763f/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
-   "square": true,
-   "age": 0,
-   "genres": [
-    "策略",
-    "模擬"
-   ],
-   "blurb": "經營一家遊戲公司，達成百萬人氣。 這是大幅強化後的升級版，新增了在自己公司內部開發遊戲機的功能以及轉職系統。 找尋優秀職員並對他們進行培養吧。 培養公司職員後，可開發的遊戲種類和內容會變多。尋找出人氣組合，在新型主機上進行發售吧！不僅如此，程式員及音樂製作等與遊戲相關的職業系統也將登場。 成為遊戲界的霸者吧。 ---- KAIROSOFT旗下的其他模擬遊戲情報可連線至Kairo公園查看喔！ http://kairopark.jp https://twitter.com/kairokun2010",
    "pct": 80,
    "desc": "-80%  TWD 30(原價 150)",
    "src": "ios_deals"
@@ -550,22 +527,6 @@
   },
   {
    "platform": "iOS",
-   "title": "地下城與治療者 : Raid Manager",
-   "url": "https://apps.apple.com/tw/app/%E5%9C%B0%E4%B8%8B%E5%9F%8E%E8%88%87%E6%B2%BB%E7%99%82%E8%80%85-raid-manager/id1437211990?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/d1/6d/e6d16d70-b6dd-2a34-8aef-37afa280328a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-   "square": true,
-   "age": 12,
-   "genres": [
-    "模擬",
-    "角色扮演"
-   ],
-   "blurb": "※您可以在沒有網路連接的情況下，進行單機遊戲。 *請注意，刪除遊戲後，將自動刪除手機上自動保存的遊戲。 建議將遊戲進度保存到雲端上。 †捕師 動作角色扮演遊戲 地下城與治療者(Raid Manager)是3D即時RPG。 與一名坦克和三名攻擊手一起扮演副本領導者和捕師的角色，探索在黑暗中的獨特副本。 †從未有過的操作系統 遊戲中內置了新創且操作簡單的快速施法系統。 這種新的操作系統為您提供與實際施法相同的體驗，並且針對手機操作進行了優化。 †嶄新經驗和巨大成就感 帶領與治癒各種不同的團隊成員，與他們一起成長並挑戰更困難的副本，在通過副本之後，將獲得滿足的成就感。 †收集各種英雄和無數裝備 透過",
-   "pct": 67,
-   "desc": "-67%  TWD 30(原價 90)",
-   "src": "ios_deals"
-  },
-  {
-   "platform": "iOS",
    "title": "逆轉裁判123成步堂精選集",
    "url": "https://apps.apple.com/tw/app/%E9%80%86%E8%BD%89%E8%A3%81%E5%88%A4123%E6%88%90%E6%AD%A5%E5%A0%82%E7%B2%BE%E9%81%B8%E9%9B%86/id1621065119?uo=4",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/00/c6/6f/00c66fb0-2155-e80e-c811-b67de1795236/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
@@ -613,18 +574,18 @@
   },
   {
    "platform": "iOS",
-   "title": "TERRIGEAR",
-   "url": "https://apps.apple.com/tw/app/terrigear/id6830704697?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/88/16/1b8816fd-1c82-79ad-2d32-420bee44d0e8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+   "title": "塔與傭兵團",
+   "url": "https://apps.apple.com/tw/app/%E5%A1%94%E8%88%87%E5%82%AD%E5%85%B5%E5%9C%98/id6801980968?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/b2/03/99b203c1-0331-fd87-f37b-c7e52ef43e6c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
    "square": true,
-   "age": 6,
+   "age": 12,
    "genres": [
-    "策略",
-    "動作"
+    "模擬",
+    "角色扮演"
    ],
-   "blurb": "俯視與背後視角隨時切換，親自駕駛機甲作戰。 從4隊16台到最多7隊28台下達命令：兵分多路同時進攻多個區域，或集結起來合力拿下一處。 在競技場或地圖上與其他玩家的部隊交戰。支援iPhone直向與橫向畫面。 機甲動作、小隊即時戰略與攻城略地的玩法，集結在同一個戰場。更換部件與武器，培養駕駛員，從加姆帝國手中逐一奪下大陸的每個區域。 【俯視與背後，兩種視角】 ● 俯視的近、中、遠，以及背後的近、中、遠視角，隨時都能用「視角」按鈕切換（可狙擊的機體還能使用超遠視角） ● 用俯視掌握整體戰況，用背後視角緊貼機體身後作戰 ● 在背後視角下，滑動螢幕就能轉動鏡頭 【向7支隊伍下達作戰命令】 ● 每隊最多4",
+   "blurb": "招募傭兵、培育他們，再送上999層高塔的自動戰鬥傭兵團經營遊戲。你是團長。 連結世界的高塔已經開啟。穿越崩毀王國、迷霧竹林，以及鋼鐵與火藥的帝國，前往龍巢。征服50層高塔後，第51層起將進入深淵。超越第100層，登塔之旅仍會繼續。 [挑選並培育傭兵] 邂逅不同種族與職業的傭兵。評估潛力，安排訓練、休息與薪資。年齡、疲勞和士氣都會影響戰力。分配裝備、升級設施，準備下一次遠征。 [編隊並觀戰] 戰鬥會自動進行。由誰守住前排、誰負責治療、誰攻擊敵方後排，都由團長決定。針對樓層變異，準備隊伍與遺物。 [留下同伴的紀錄] 各有故事的傳奇英雄與羈絆委託，以及同伴的成長、退休、陣亡與轉生，正等著你。在塔中邂",
    "pct": 50,
-   "desc": "-50%  TWD 10(原價 20)",
+   "desc": "-50%  TWD 30(原價 60)",
    "src": "ios_deals"
   },
   {
@@ -645,6 +606,22 @@
   },
   {
    "platform": "iOS",
+   "title": "TERRIGEAR",
+   "url": "https://apps.apple.com/tw/app/terrigear/id6830704697?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/88/16/1b8816fd-1c82-79ad-2d32-420bee44d0e8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+   "square": true,
+   "age": 6,
+   "genres": [
+    "策略",
+    "動作"
+   ],
+   "blurb": "俯視與背後視角隨時切換，親自駕駛機甲作戰。 從4隊16台到最多7隊28台下達命令：兵分多路同時進攻多個區域，或集結起來合力拿下一處。 在競技場或地圖上與其他玩家的部隊交戰。支援iPhone直向與橫向畫面。 機甲動作、小隊即時戰略與攻城略地的玩法，集結在同一個戰場。更換部件與武器，培養駕駛員，從加姆帝國手中逐一奪下大陸的每個區域。 【俯視與背後，兩種視角】 ● 俯視的近、中、遠，以及背後的近、中、遠視角，隨時都能用「視角」按鈕切換（可狙擊的機體還能使用超遠視角） ● 用俯視掌握整體戰況，用背後視角緊貼機體身後作戰 ● 在背後視角下，滑動螢幕就能轉動鏡頭 【向7支隊伍下達作戰命令】 ● 每隊最多4",
+   "pct": 50,
+   "desc": "-50%  TWD 10(原價 20)",
+   "src": "ios_deals"
+  },
+  {
+   "platform": "iOS",
    "title": "勇者鬥惡龍X　覺醒的五種族　OFFLINE",
    "url": "https://apps.apple.com/tw/app/%E5%8B%87%E8%80%85%E9%AC%A5%E6%83%A1%E9%BE%8Dx-%E8%A6%BA%E9%86%92%E7%9A%84%E4%BA%94%E7%A8%AE%E6%97%8F-offline/id6504323939?uo=4",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/3e/bc/143ebcfe-fbef-6229-cafc-8358bc68eefd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -656,6 +633,22 @@
    "blurb": "◆這是能離線遊玩的《勇者鬥惡龍X》的「故事」 《勇者鬥惡龍X OFFLINE》中文版登陸智慧型手機！ 《勇者鬥惡龍X OFFLINE》終於推出中文版！ 在「雅斯特露琪亞」的世界中，親身體驗壯大的冒險！ ◆玩家的靈魂將轉生至「雅斯特露琪亞」的世界中 ＜冒險的舞台＞ 本作中展開冒險的舞台是由五個大陸與數個島嶼組成的世界「雅斯特露琪亞」。 主角（玩家）將遊歷五個種族居住的各個大陸， 與夥伴們一起踏上旅程，拯救逐漸被魔瘴侵蝕的雅斯特露琪亞！ 【資料下載注意事項】 ※欲遊玩遊戲本篇，需要額外下載約9GB的資料。 ※建議盡可能在良好的連線環境下進行下載。 ◆超大型擴充下載內容 描繪了本篇結束後故事，內容豐",
    "pct": 46,
    "desc": "-46%  TWD 320(原價 590)",
+   "src": "ios_deals"
+  },
+  {
+   "platform": "iOS",
+   "title": "Poppy Playtime Chapter 1",
+   "url": "https://apps.apple.com/tw/app/poppy-playtime-chapter-1/id1610947489?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/40/e1/ab/40e1abb0-cfcb-1efb-2eac-f8b274028e8c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+   "square": true,
+   "age": 12,
+   "genres": [
+    "益智",
+    "冒險"
+   ],
+   "blurb": "You must stay alive in this horror/puzzle adventure. Try to survive the vengeful toys waiting for you in the abandoned toy factory. Use your GrabPack to hack electrical circuits or nab anything from afar. Explore the mysterious facility... and don't get caught. ---Welcome to Playtime Co.!--- Playtim",
+   "pct": 44,
+   "desc": "-44%  TWD 50(原價 90)",
    "src": "ios_deals"
   },
   {
@@ -692,6 +685,21 @@
   },
   {
    "platform": "iOS",
+   "title": "DRAGON QUEST VI",
+   "url": "https://apps.apple.com/tw/app/dragon-quest-vi/id949745100?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/84/77/a184777d-0813-2baa-84b6-a2ab52c99539/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "square": true,
+   "age": 6,
+   "genres": [
+    "角色扮演"
+   ],
+   "blurb": "◆關於在購買時會顯示“待命中”，無法進行下載的現象 已確認如果嘗試通過移動資料通信下載的話， 根據終端的通信環境，會發生這種現象。 我們已經確認通過Wi-Fi通信環境重新下載後 能夠順利完成下載。 ******************** 勇者鬥惡龍天空系列的最終作品！ 圍繞著兩個世界的冒險《勇者鬥惡龍VI 夢幻大地》在智能手機上登場！ 勇者失去的記憶將兩個世界連接在一起！ 本作是一次性買斷的！ 在下載後，不需要再支付任何費用。 ******************** ◆序言 主人公是住在邊境村莊萊夫科德的少年。 和唯一的妹妹一起過著平靜的生活， 然而因機緣巧合，他受到了山之精靈的啟示，決意",
+   "pct": 41,
+   "desc": "-41%  TWD 290(原價 490)",
+   "src": "ios_deals"
+  },
+  {
+   "platform": "iOS",
    "title": "DRAGON QUEST V",
    "url": "https://apps.apple.com/tw/app/dragon-quest-v/id933113994?uo=4",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/a9/25/4ca92502-a197-7272-300e-269b79f69229/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -707,17 +715,17 @@
   },
   {
    "platform": "iOS",
-   "title": "DRAGON QUEST IV",
-   "url": "https://apps.apple.com/tw/app/dragon-quest-iv/id847381935?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/cb/42/54cb42e2-e4eb-32ae-e836-a541fd5f3f82/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "title": "DRAGON QUEST III",
+   "url": "https://apps.apple.com/tw/app/dragon-quest-iii/id911208088?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/e2/f6/b1e2f6a7-92e1-5f61-fc82-824a72ffd846/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
    "square": true,
    "age": 6,
    "genres": [
     "角色扮演"
    ],
-   "blurb": "******************** 勇者鬥惡龍天空系列的第一作，《勇者鬥惡龍IV》隆重登場！ 其令人感動的故事是以總共五章＋α的選集形式展開的，在iPhone／iPod touch／iPad體驗它的樂趣吧。 本作是一次性買斷的！ 在下載後，不需要再支付任何費用。 ******************** ◆ 序言 遊戲以同一個世界作為舞台，在各個章節中由不同的主人公在不同的城鎮中展開各自的故事。 ・第１章～王宮的戰士們～ 講述充滿正義感的心地善良的王宮戰士“萊昂”的故事。 ・第２章～頑皮公主的冒險～ 講述癡迷於武術，憧憬外出冒險的公主殿下“阿莉娜”和宣誓效忠公主的神官“克裡弗特”，以及看",
+   "blurb": "《勇者鬥惡龍III 傳說的起點……》，一款無論是評價還是銷量都堪稱頂峰的佳作，終於登陸到手機平台上了！ 現在只需在手機上即可體驗到完整的洛特三部曲！ 本作是一個完整的幻想世界，在裡面您可以體會到每個武器的奇妙，感受到每個咒文的壯觀。只需下載一次，便不用再購買也不用再下載任何其他東西！ 《勇者鬥惡龍III 傳說的起點……》有著獨立的劇情，即使沒玩過《勇者鬥惡龍I》和《勇者鬥惡龍II》也可以體會到遊戲的樂趣。 ◆ 序言 在16歲生日的早上，勇者奧爾特加的孩子覲見了阿拉罕的國王，並提出希望前往討伐魔王巴拉莫斯。 在旅途的前方有著什麼樣的試煉等待著我們的勇者呢，他是否能夠完成父親都沒有實現的任務？ ◆",
    "pct": 41,
-   "desc": "-41%  TWD 290(原價 490)",
+   "desc": "-41%  TWD 190(原價 320)",
    "src": "ios_deals"
   },
   {
@@ -801,6 +809,21 @@
   },
   {
    "platform": "iOS",
+   "title": "DRAGON QUEST",
+   "url": "https://apps.apple.com/tw/app/dragon-quest/id911201894?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/85/dc/1f85dc82-12d8-4339-8499-268efd58f0f1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "square": true,
+   "age": 6,
+   "genres": [
+    "角色扮演"
+   ],
+   "blurb": "******************** 《勇者鬥惡龍》系列開山之作終於登陸手機！快來體會吸引了兩代人的經典RPG的不朽魅力！ 通過這款遊戲，你可以進入一個劍與魔法的完整世界！只需下載一次，便不用再購買也不用再下載任何其他東西！ ******************** ◆ 序言 邪惡的龍王打破了阿雷夫加爾德的和平，他奪走了光之石，令世界陷入了無盡的黑暗之中。 是時候了，繼承了洛特血脈的年輕人啊，發揮出你體內蘊藏的勇者之力，打敗龍王拯救世界吧！ ◆ 遊戲特色 ·系列首作 體會最初的經典，重溫數百萬日本玩家在上世紀80年代時的感動。 化身為傳說中的勇者洛特的後人，在阿雷夫戈爾德的大地上感受一段經",
+   "pct": 33,
+   "desc": "-33%  TWD 60(原價 90)",
+   "src": "ios_deals"
+  },
+  {
+   "platform": "iOS",
    "title": "Kingdom Rush 6: Genesis TD",
    "url": "https://apps.apple.com/tw/app/kingdom-rush-6-genesis-td/id6759664029?uo=4",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/f2/30/bbf2303e-e977-4be5-830b-9d36f8dc853f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -828,6 +851,22 @@
    "blurb": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules are present as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yo",
    "pct": 32,
    "desc": "-32%  TWD 150(原價 220)",
+   "src": "ios_deals"
+  },
+  {
+   "platform": "iOS",
+   "title": "Slay the Spire",
+   "url": "https://apps.apple.com/tw/app/slay-the-spire/id1491530147?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/0c/92/910c920a-0ab6-1939-e297-083995b640c7/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/512x512bb.jpg",
+   "square": true,
+   "age": 12,
+   "genres": [
+    "卡牌桌遊",
+    "角色扮演"
+   ],
+   "blurb": "我們將卡牌遊戲與 Roguelike 遊戲融為一體，製作出了這款最棒的單機牌組構築遊戲。打造出獨一無二的牌組、遇見無數離奇的生物、發現威力強大的遺物、去屠戮這座高塔吧！ 遊戲特色 - 動態構建的牌組：謹慎選擇你的卡牌！在攀爬高塔的途中邂逅百餘張不同的卡牌，選擇是否將它們加入你的牌組，透過組合和搭配來讓牌組發揮力量，打敗敵人、挑戰登頂。 - 不斷變化的高塔：每次開始爬塔的旅程時，高塔的構造都會發生變化。是選擇高風險高回報，還是謹慎前行？面對不同的敵人、選擇不同的卡牌、發現不同的遺物、甚至挑戰不同的首領！ - 威力強大的遺物：在塔中你將發現名為遺物的各種強大物品，這些遺物可能會與你的牌組產生強大的",
+   "pct": 31,
+   "desc": "-31%  TWD 220(原價 320)",
    "src": "ios_deals"
   },
   {
@@ -861,16 +900,16 @@
   },
   {
    "platform": "iOS",
-   "title": "圍棋Lab：AI圍棋 KataGo引擎",
-   "url": "https://apps.apple.com/tw/app/%E5%9C%8D%E6%A3%8Blab-ai%E5%9C%8D%E6%A3%8B-katago%E5%BC%95%E6%93%8E/id6757245003?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/de/66/b6de66a6-03bd-b2f3-e680-964f89102652/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "title": "Shotgun King",
+   "url": "https://apps.apple.com/tw/app/shotgun-king/id6744170498?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/33/3c/7d333c06-bef9-918d-fe6e-aac08f874091/AppIcon-0-0-1x_U007epad-0-1-GLES2_U002c0-85-220.jpeg/512x512bb.jpg",
    "square": true,
-   "age": 0,
+   "age": 12,
    "genres": [
-    "策略",
-    "卡牌桌遊"
+    "益智",
+    "策略"
    ],
-   "blurb": "集對弈、分析、復盤與棋譜研究於一體的圍棋 App。 在 iPhone 上輕鬆對弈、觀戰與分析，在 iPad 和 Mac 上運用大螢幕進行深入的棋譜分析與研究。 支援 iCloud 棋譜同步，切換裝置也能繼續分析與復盤。 一次購買，即可在 iPhone、iPad 和 Mac 上使用完整版本。 【KataGo 引擎】 採用 KataGo v1.18.2，結合 Metal 與 Core ML，實現快速的裝置端 AI 分析。 支援 ConvNet、Transformer，以及模擬人類棋風的 HumanSL 模型。 從輕量高速模型到高精準度大型模型，可依裝置效能與研究需求自由選擇。支援調整搜尋次數及引擎",
+   "blurb": "Chess, but all your army has gone over to the white side, leaving you with nothing but your royal shotgun and your wounded pride. Carried by your dark folly, you decide it's time to teach those white pieces to fear the Shotgun King. Every turn, you may either move your king or shoot at enemy pieces,",
    "pct": 25,
    "desc": "-25%  TWD 90(原價 120)",
    "src": "ios_deals"
@@ -893,6 +932,20 @@
   }
  ],
  "news": [
+  {
+   "platform": "Nintendo",
+   "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+   "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+   "date": "2026-12-20T16:00:00+00:00",
+   "src": "nintendo"
+  },
+  {
+   "platform": "Nintendo",
+   "title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+   "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+   "date": "2026-12-20T14:00:00+00:00",
+   "src": "nintendo"
+  },
   {
    "platform": "Nintendo",
    "title": "Poll: Which Mega Man 5 Box Art Is The Best?",
@@ -936,18 +989,18 @@
    "src": "nintendo"
   },
   {
-   "platform": "Nintendo",
-   "title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
-   "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
-   "date": "2026-12-19T12:00:00+00:00",
-   "src": "nintendo"
+   "platform": "PlayStation",
+   "title": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
+   "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
+   "date": "2026-12-20T15:15:00+00:00",
+   "src": "playstation"
   },
   {
-   "platform": "Nintendo",
-   "title": "Talking Point: What Are You Playing This Weekend? (19th December)",
-   "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
-   "date": "2026-12-19T10:00:00+00:00",
-   "src": "nintendo"
+   "platform": "PlayStation",
+   "title": "Free PS5 Open World Ananta's Microtransactions Revealed",
+   "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+   "date": "2026-12-20T13:30:00+00:00",
+   "src": "playstation"
   },
   {
    "platform": "PlayStation",
@@ -992,18 +1045,25 @@
    "src": "playstation"
   },
   {
-   "platform": "PlayStation",
-   "title": "Talking Point: What Are You Playing This Weekend? - Issue 663",
-   "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
-   "date": "2026-12-19T00:00:00+00:00",
-   "src": "playstation"
+   "platform": "Xbox",
+   "title": "Reminder: Eight Games Disappear From Xbox Game Pass At The End Of The Year",
+   "url": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year",
+   "date": "2026-12-20T16:00:00+00:00",
+   "src": "xbox"
   },
   {
-   "platform": "PlayStation",
-   "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
-   "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-   "date": "2026-12-18T18:45:00+00:00",
-   "src": "playstation"
+   "platform": "Xbox",
+   "title": "Poll: How Many Xbox Games Have You Actually Bought In 2026?",
+   "url": "https://www.purexbox.com/features/poll-how-many-xbox-games-have-you-actually-bought-in-2026",
+   "date": "2026-12-20T14:00:00+00:00",
+   "src": "xbox"
+  },
+  {
+   "platform": "Xbox",
+   "title": "Feature: Three Xbox Games We've Given 'Outstanding' 10/10 Scores To In 2026",
+   "url": "https://www.purexbox.com/features/three-xbox-games-weve-given-outstanding-1010-scores-to-in-2026",
+   "date": "2026-12-20T12:00:00+00:00",
+   "src": "xbox"
   },
   {
    "platform": "Xbox",
@@ -1041,27 +1101,6 @@
    "src": "xbox"
   },
   {
-   "platform": "Xbox",
-   "title": "007 First Light Sequel Announced And It's Already In Development",
-   "url": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-its-already-in-development",
-   "date": "2026-12-18T16:31:00+00:00",
-   "src": "xbox"
-  },
-  {
-   "platform": "Xbox",
-   "title": "Talking Point: How Much Time Have You Spent Gaming On Xbox Consoles This Year?",
-   "url": "https://www.purexbox.com/news/2026/12/talking-point-how-much-time-have-you-spent-gaming-on-xbox-consoles-this-year",
-   "date": "2026-12-18T15:33:00+00:00",
-   "src": "xbox"
-  },
-  {
-   "platform": "Xbox",
-   "title": "Poll: What Are Your Most Anticipated Xbox Games Of 2027?",
-   "url": "https://www.purexbox.com/features/poll-what-are-your-most-anticipated-xbox-games-of-2027",
-   "date": "2026-12-18T14:41:00+00:00",
-   "src": "xbox"
-  },
-  {
    "platform": "EA",
    "title": "EA 併入 Savvy Entertainment 沙烏地 PIF 公布電玩集團重組 - 蕃新聞",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xaWNpdkV3QVZjLWVrb3NSUFRKbW1zZmxYTTNNV2drWTQ0M0Q1N2t3U3Z2TW9MM3hwd1N6QUxXTzhkenhyQVF3NjhOb3pzZjZUU2c?oc=5",
@@ -1080,13 +1119,6 @@
    "title": "EA之名消融入Savvy Entertainment，PIF將該發行商與Savvy Games Group合併 - Gamereactor China",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGt0aW13bE8zS1p5bkNYZVhrQ2s4Nmxxd2V2Q0NFUmZRRE5mbHZIYm43NGRveWhBeVFQb0RtTGtWcjlZVDZUUWVBaEVJZ0kyX29IZzNhWFllT2VCbEd5bVUzZVBjYUYtVWNHVjFqeWNGR2ZmRmc1dmZsMWZ6MHZGUQ?oc=5",
    "date": "2026-12-19T01:52:34+00:00",
-   "src": "ea"
-  },
-  {
-   "platform": "EA",
-   "title": "《Pokémon GO》淪為EA提款機？EA與Scopely併入沙國新公司Savvy Entertainment - 4Gamers",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXZydG9pZXBjUnpreFEyZ29vNm9NR2pRYWRtdU5PRV9XcVk2U1BHeW12NjhPREQxblg2V0VMdjBKVXo3YTliUldUMjZ3TGFROUQ3LW9UQnhVSVFTandaQ1J1NFJmRjdfb2htVDBROUFPZHZpYllVOFB1bHlaN1pNOExtVXdDM3ZxMm5LMTU2MA?oc=5",
-   "date": "2026-12-17T10:30:41+00:00",
    "src": "ea"
   },
   {
@@ -1115,6 +1147,13 @@
    "title": "EA 《FC 27》妖人攻略：生涯模式最佳年輕球員與潛力新星完整養成推薦名單指南 - games.gg",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRGZzMTkwS2VTdVk2cXZ2ZnhoS250Z1UzRGZhZWZnMzg4UUFMNG9fbFFWX0o1NF9TYmI1a04wTEZ4b0ZURXNmdzZSaF9TOVZtbHRUblZaRDB2VGctOHg5WDFDakUwRzA3OWRGZTVKUkY1MkJQbFpGWWVodEtVNkY2ZEV0VmdJREZ6SFhYa1pmMkp6ZXFucVJ0OWpFaHA5cDF3WmY2QnhpV3RtVzhRcW9TRTF6blNvTVVNU0JmdWtHQ3BNZlZKOW5YY3d6bWFtTFRONVVrSTF5Y3NBdXppMk1BTGVCb2ExUENsdFRtUzNULXVFenNoUkdFX3llRnBnakx3OWRCMnZ5ZXE?oc=5",
    "date": "2026-12-13T21:50:01+00:00",
+   "src": "ea"
+  },
+  {
+   "platform": "EA",
+   "title": "EA FC 27 發售日公布：現已全面推出，搶先體驗與 9 月 25 日正式上線時間表一覽 - games.gg",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWVJvTHpRc1ZxSWlhT2ZkNjMtZ2lvNGVKSTM0elNINDV5MzVGNlg0YWlFYTdEcXYwajJzVk11ei13M1F2U3RoYndQOXRDVHo4Y19MVUZpMEJrYm0wZThRR1dLLThHdjdXemRQSkhIX0NmRU1TejVyWDdsWjNqZ29aVVBydE5oU2Z5YUNwTlNvQjl3Nm5wT2lwNGV4Z0dfXzF0aUh0U0hSRnpnSmY3b1F4akotLVRWbnd6bmgtemZYS2hxYVFWSzdKU1NicDBDSG9JNU4xVXdhc0hVYlozOVhqWEpldkU2MjR1QTJjVGZ3?oc=5",
+   "date": "2026-12-13T19:16:50+00:00",
    "src": "ea"
   },
   {
@@ -1175,9 +1214,23 @@
   },
   {
    "platform": "Steam",
+   "title": "《酒鬼女神的酒詭》Steam全球銷量突破300萬 開發者WHO YOU不排除「免費更新」方向 - 4Gamers",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHVpbHFaN3B6WmtTQWN0cmR5RVhBMHppYVJPNnFkNVNYenFCR0xLV2FBcGNSV1pLRDR4N3ZxMUF3bEhwbDFWZUhzSzdFM2pZLUJTeG9pdVoyaEZOSHhZZG5WcW9qWldXZ2tVVVl4YWRaQndVUUZmRE1tRV90Nk41OHRsOFIxdGVPWnVoZXc0ZldybWViYm9FMmVfRGF2cy1JcU8wNENFTQ?oc=5",
+   "date": "2026-12-20T11:10:46+00:00",
+   "src": "steam_news"
+  },
+  {
+   "platform": "Steam",
    "title": "《Deitsa 的終幕 蝶華的鳥籠》1 月 21 日上 Switch 與 Steam 原作免費遊戲下載破 7 萬 - Ludens Media",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93WUpSc0ZqTVhEa2FGeFFGa2N6UHJCWlg1Tk80WXhvRGUwRFI2ZjBZZ0ZmR01MS0RyZk1OSG9JVkQ5ZjhyZEZHdGxiMjgwRGxkRE5hMXdjY3NYYWotdVI3U2phWHJVXzFDYlVMSG1vUzg0eU1JYnBLZnkzSQ?oc=5",
    "date": "2026-12-20T10:34:00+00:00",
+   "src": "steam_news"
+  },
+  {
+   "platform": "Steam",
+   "title": "Valve 更新 Steam 第三方活動準則 以試玩版為主的替代活動一律不受理 - Ludens Media",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT0dfOVM2UTRYbmVGYkhvRmFjV0JCUG0zUjQyQnByckpHYkFzeXlwS2FtUjFFNkpMTWJuWjY1T2h0VTgteEpjVzlES1ExSTRfUDdGSVduVXVncEZtZzhmMVZKUmRmSl9WaElGR2tySzZCZEh3WVJXUEsyR0kyR1dpWWNLb1Q3X2Jm?oc=5",
+   "date": "2026-12-20T10:04:00+00:00",
    "src": "steam_news"
   },
   {
@@ -1191,7 +1244,7 @@
    "platform": "Steam",
    "title": "讓遊戲成為學習起點 北市扎根幼兒STEAM教育 - Yahoo新聞",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNdk15R19fTHoxV2VMY3VzVVcwRnUzY1oyaE0wbGI4R2pHUVc2RlVIamdkOHl2aFpMa3JoOXM2bVZUNFBwVExKUk1SXzZuZFM0N1YxOFZpUUZ3VzFvZ1J6VEhDZFVibEIwMHpQU2FLVWpPYXZNMjRkV3E5TEJBQ1M3blltNEVwWTBsVmNSUlNKdGNUZThjQUpCZXF2NDE2YXh0QmpudmxoZXdCdzloYkNYcTY0M0cwYlZFdVljZi1pZWpvSG0xaXd3YzBLdlo3cWp2NWFvNUt5bS1jV1BQdnVPU3hoQS1CUXRnVGYtd05uQ1c3a1JYYlA5Y2UyQWNmVmRxTlBmckVLd05jazBMX2hwblpPZXhLaWU4UVZyZmszeVdlLXdVVHdZ?oc=5",
-   "date": "2026-12-20T07:18:45+00:00",
+   "date": "2026-12-20T07:10:57+00:00",
    "src": "steam_news"
   },
   {
@@ -1216,31 +1269,10 @@
    "src": "steam_news"
   },
   {
-   "platform": "Steam",
-   "title": "童年經典「魔獸信長」回來了！《信長：天下再臨》Steam免費上線 - ETtoday遊戲雲",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVYl9tdUJjTXZXX3hwMjNRcGoyTVhOd3MyU2M2MHRPOF8wamNaRWVfc19DVzJXdFFOZzdoYW1hR1ZObEpiQXNnM3pmQjFPNmZXcjZpRGttQdIBTEFVX3lxTE40eXlpTFliTEFVNU12R0FYSlZBWTVCUHdsQ0FEa1NLOE0xM2VmTUowM0RoTnhDSGdlV0Q3ek43T0NTWjhIa0lYNHFWcVQ?oc=5",
-   "date": "2026-12-19T13:36:00+00:00",
-   "src": "steam_news"
-  },
-  {
-   "platform": "Steam",
-   "title": "《山谷來信》溫泉旅館經營遊戲 Steam 上市 有春季七個營業日免費試玩版 - Ludens Media",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMTB2WlNtZDBTdVFDcWtkaDJibHdVNjN6bl8wVFFuQ193SllDZFVTd1pFZF9WYTVIMjJRNTJmZUplSEYtd3RpOV9QdWxYSjNmOUZVRWdITVREM2tvZGNyNVNJc0FTbVRjZEVndlVCYkJUZw?oc=5",
-   "date": "2026-12-19T13:13:00+00:00",
-   "src": "steam_news"
-  },
-  {
    "platform": "Epic",
    "title": "Steam、Epic 限免遊戲領到手軟！這款 Chrome 擴充功能幫你自動領取 5 大平台免費遊戲 - T客邦",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMGV1WV8zTWdDWW5oTmsyNHIySmFBcVFqY2dGTGVOVEx0NXVZb0x5dlVUdUFoeWVCUFd2Zzc5bi1uTlZGRV9jNUY3dWNmSlR6RlZyZ2F5SnRCSXN1NDVEaWM3RDdvUkdLcFhWNDZ6Mm5UQlhiRU5qSUlrY3N0REVQaGpGOA?oc=5",
    "date": "2026-12-20T08:30:00+00:00",
-   "src": "epic_news"
-  },
-  {
-   "platform": "Epic",
-   "title": "Epic Games 2026 聖誕假期連續送開跑！一日限免神秘遊戲名單（持續更新） - 蘋果仁",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuRjRUTjdUcHZiV1YtVE1GeDd0TlVrUXV0LW01TjhGbU9fYTVJZ1hmWklVX1pkcmItQ2xYc3VhZHdiYkZUNXlfY3dTRGLSAVJBVV95cUxQbU5EcnZrVmZFblRrbVc4SktlMmZiNlZTMUc2bjhnaU1GQng0RUZSV1BJOGZKV043R21QazZDTlJ4SlN1UU5WczFySW00THBFVnV3?oc=5",
-   "date": "2026-12-20T06:10:46+00:00",
    "src": "epic_news"
   },
   {
@@ -1283,6 +1315,13 @@
    "title": "《速速上菜！》Epic 限時免費領取 12 月 20 日凌晨 0 點截止 - Ludens Media",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ULTJRY2tqWmpzYWFTRmJZVm5TVFhPNzVNWHpBeUMxSHhpLXhETHkyaXFMMXQzb2VGZG1SQ2RsSi1rZlJPWDMwNW5hQzJPU1A3V2Z4ZmVpQkFOQlRrc1R6ZHR2Zw?oc=5",
    "date": "2026-12-18T22:31:00+00:00",
+   "src": "epic_news"
+  },
+  {
+   "platform": "Epic",
+   "title": "《沙石鎮時光》免費領取：前往 Epic Games 商店即可領取 - games.gg",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2lQOFVGQXp3bEFNcU5MQjZtaElzN1p3djVOZS01UEQ5YmlTNE4tVzZFQXEya1g5UkdZb3FpNUYtenZrYVpPOHBkMk5LWDZ1VmpoU1ZrdExZTHNDQUhnbVYwTHhzdWh3RnZOQ21qV0FsVlVBYVdtcG13S2cwQlNkT2g2a3EwNHhkRlhVdG9QYk9KZS15UTltbDBqclVHSTVlR1MtV0JWUFh1S1BiQ0VkLU9aY1pJVlpJT1V5ZlZ3Zk9qLVZrN3BySlZpY0o1bXNBNi1ZTzcyVjdodTV1NUM4TGZ1QXR3M0tBSkoyRXota1V1YmtpcXdnT0VOb01ndw?oc=5",
+   "date": "2026-12-18T13:49:18+00:00",
    "src": "epic_news"
   },
   {
@@ -1345,7 +1384,7 @@
    "platform": "iOS",
    "title": "Epic Games 2026 聖誕假期連續送開跑！一日限免神秘遊戲名單（持續更新） - 蘋果仁",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuRjRUTjdUcHZiV1YtVE1GeDd0TlVrUXV0LW01TjhGbU9fYTVJZ1hmWklVX1pkcmItQ2xYc3VhZHdiYkZUNXlfY3dTRGLSAVJBVV95cUxQbU5EcnZrVmZFblRrbVc4SktlMmZiNlZTMUc2bjhnaU1GQng0RUZSV1BJOGZKV043R21QazZDTlJ4SlN1UU5WczFySW00THBFVnV3?oc=5",
-   "date": "2026-12-20T06:10:46+00:00",
+   "date": "2026-12-18T07:34:24+00:00",
    "src": "ios_news_tw"
   },
   {
@@ -1448,13 +1487,85 @@
   },
   {
    "platform": "Android",
-   "title": "收集型 RPG《陰屍路：全員出擊》於 Google Play 商店開放預先註冊 躲避喪屍的追擊！ - PChome Online 新聞",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmF4cFgyLW5aX2VQcHBPUUh0Qm9teGxrT29VYmlFUFh1aVBvWTNPbTZIcklDWWtqVk1XVkNwTXc3enVfZTRYOTd1X2NhblF2blQ3ekZjUjE0TEUyZVlhSHNWZFBlX0x5Z1JlSTBWc2FocXpYVU5XSzZKaVFPd3ZSdU13T3ZmMVVO?oc=5",
+   "title": "收集型 RPG《陰屍路：全員出擊》於 Google Play 商店開放預先註冊 躲避喪屍的追擊！ - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FZXpBWDYtS0FpMzg1NW5nT3hFdXJUMGF5b2x5VzFrQUpiUzRsdjlubHpjQVNaMkI0WnplN1pub2x2SEQ0R254VlItNVlJSWI0UkE?oc=5",
    "date": "2026-10-23T07:00:00+00:00",
    "src": "android_news"
   }
  ],
  "new": [
+  {
+   "platform": "Steam",
+   "title": "Bible Quest",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5407850",
+   "appid": 5407850,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "SpaceRabbit",
+   "desc": "TWD 97",
+   "url": "https://store.steampowered.com/app/4148090",
+   "appid": 4148090,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "슬롯 포지 (Slot Forge)",
+   "desc": "TWD 69",
+   "url": "https://store.steampowered.com/app/5771400",
+   "appid": 5771400,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "Window Engine",
+   "desc": "TWD 32",
+   "url": "https://store.steampowered.com/app/5673250",
+   "appid": 5673250,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "1,000,000 Zombies",
+   "desc": "TWD 125",
+   "url": "https://store.steampowered.com/app/5673600",
+   "appid": 5673600,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "小马",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5634320",
+   "appid": 5634320,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "Puzzle Realms",
+   "desc": "TWD 52",
+   "url": "https://store.steampowered.com/app/5404700",
+   "appid": 5404700,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "Pixel Pushers",
+   "desc": "TWD 43",
+   "url": "https://store.steampowered.com/app/5608760",
+   "appid": 5608760,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
+   "title": "Mutant Alley 3",
+   "desc": "TWD 138",
+   "url": "https://store.steampowered.com/app/5654500",
+   "appid": 5654500,
+   "src": "steam_new"
+  },
   {
    "platform": "Steam",
    "title": "Crownibble",
@@ -1521,6 +1632,14 @@
   },
   {
    "platform": "Steam",
+   "title": "Goldfish Simulator",
+   "desc": "TWD 31",
+   "url": "https://store.steampowered.com/app/4658470",
+   "appid": 4658470,
+   "src": "steam_new"
+  },
+  {
+   "platform": "Steam",
    "title": "StarBurst Incremental",
    "desc": "TWD 159",
    "url": "https://store.steampowered.com/app/5666520",
@@ -1533,86 +1652,6 @@
    "desc": "TWD 70",
    "url": "https://store.steampowered.com/app/4630030",
    "appid": 4630030,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Tavern Game Night",
-   "desc": "TWD 175",
-   "url": "https://store.steampowered.com/app/5071850",
-   "appid": 5071850,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Stuck in a Trench",
-   "desc": "TWD 118",
-   "url": "https://store.steampowered.com/app/4138540",
-   "appid": 4138540,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "MischKartell",
-   "desc": "TWD 86",
-   "url": "https://store.steampowered.com/app/5686440",
-   "appid": 5686440,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Rudravati: Curse of Bhankilla",
-   "desc": "TWD 148",
-   "url": "https://store.steampowered.com/app/4201310",
-   "appid": 4201310,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Destiny Hinges: A Spring-Time Fever-Dream Unwound. As Hope is Obfuscated, and Meaning is Satirized, Tragedy is Transformed Into a Burst of.",
-   "desc": "TWD 155",
-   "url": "https://store.steampowered.com/app/5394630",
-   "appid": 5394630,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "The BridgeMancer",
-   "desc": "TWD 134",
-   "url": "https://store.steampowered.com/app/1375140",
-   "appid": 1375140,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Friction",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/4781090",
-   "appid": 4781090,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Chucho",
-   "desc": "TWD 48",
-   "url": "https://store.steampowered.com/app/4033420",
-   "appid": 4033420,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "Charon's Corner",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5405790",
-   "appid": 5405790,
-   "src": "steam_new"
-  },
-  {
-   "platform": "Steam",
-   "title": "HeroNet",
-   "desc": "TWD 158",
-   "url": "https://store.steampowered.com/app/4970180",
-   "appid": 4970180,
    "src": "steam_new"
   },
   {
@@ -1910,34 +1949,10 @@
  "soon": [
   {
    "platform": "Steam",
-   "title": "SpaceRabbit",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/4148090",
-   "appid": 4148090,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "ぬいぐるみスラッシュ",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5638320",
-   "appid": 5638320,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
    "title": "Spheromania",
    "desc": "",
    "url": "https://store.steampowered.com/app/3934500",
    "appid": 3934500,
-   "src": "steam_soon"
-  },
-  {
-   "platform": "Steam",
-   "title": "1,000,000 Zombies",
-   "desc": "",
-   "url": "https://store.steampowered.com/app/5673600",
-   "appid": 5673600,
    "src": "steam_soon"
   },
   {
@@ -1986,6 +2001,30 @@
    "desc": "",
    "url": "https://store.steampowered.com/app/5636750",
    "appid": 5636750,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "Ashes of the Swarm",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/5423040",
+   "appid": 5423040,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "愛麗絲桌面冒險",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/4828800",
+   "appid": 4828800,
+   "src": "steam_soon"
+  },
+  {
+   "platform": "Steam",
+   "title": "虹彩都市",
+   "desc": "",
+   "url": "https://store.steampowered.com/app/4838120",
+   "appid": 4838120,
    "src": "steam_soon"
   },
   {
@@ -2372,24 +2411,6 @@
   {
    "platform": "iOS",
    "rank": 3,
-   "title": "DungeonSquad",
-   "desc": "TWD 150",
-   "url": "https://apps.apple.com/tw/app/dungeonsquad/id1642733080?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/b6/03/31b60330-5989-c84f-dce0-b9ed37a0fbce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-   "square": true,
-   "age": 12,
-   "rating": 4.9,
-   "count": 3194,
-   "genres": [
-    "角色扮演",
-    "動作"
-   ],
-   "blurb": "Dungeon Maker與Dungeon Defense開發商＂Game Cosater＂的最新力作！ 因無數勇者們的侵略，副本已成廢墟，魔界也遭受破壞。 你為了重建魔界，需要侵略勇者們的根據地。 在那裡，恢復魔界的力量，並擊敗光之軍隊吧。 你要獨自入侵已被光所支配的星球。 擊敗勇者，並以他們為祭品，召喚出怪物作為你的夥伴吧， 同時也要從勇者身上奪取裝備來武裝。 得到強大的力量，就可以獲得魔界之魔神們的祝福。 接合魔神與怪物的力量，壓制巨大的勇者軍團吧。 ◇ 10隻精英怪物與100個以上的專屬技能 ◇ 重建度越高，魔界的力量就越來越強大 ◇ 隨機選擇與機會所構成的Roguelike玩法 謝謝",
-   "src": "ios_top"
-  },
-  {
-   "platform": "iOS",
-   "rank": 4,
    "title": "王國保衛戰：復仇",
    "desc": "TWD 30",
    "url": "https://apps.apple.com/tw/app/%E7%8E%8B%E5%9C%8B%E4%BF%9D%E8%A1%9B%E6%88%B0-%E5%BE%A9%E4%BB%87/id1248033433?uo=4",
@@ -2407,7 +2428,7 @@
   },
   {
    "platform": "iOS",
-   "rank": 5,
+   "rank": 4,
    "title": "Kingdom Rush Frontiers 塔防生存戰爭",
    "desc": "TWD 30",
    "url": "https://apps.apple.com/tw/app/kingdom-rush-frontiers-%E5%A1%94%E9%98%B2%E7%94%9F%E5%AD%98%E6%88%B0%E7%88%AD/id598581396?uo=4",
@@ -2425,20 +2446,37 @@
   },
   {
    "platform": "iOS",
-   "rank": 6,
-   "title": "DEEMO",
+   "rank": 5,
+   "title": "Rebel Inc. (反叛公司)",
    "desc": "TWD 60",
-   "url": "https://apps.apple.com/tw/app/deemo/id700637744?uo=4",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/80/8f/6d808f9e-e5c6-cca7-5bd4-915cee7fa4a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "url": "https://apps.apple.com/tw/app/rebel-inc-%E5%8F%8D%E5%8F%9B%E5%85%AC%E5%8F%B8/id1439187947?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/d6/9c/bed69cd0-23ed-b1ef-4988-4a637d29be7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
    "square": true,
-   "age": 0,
-   "rating": 4.8,
-   "count": 4479,
+   "age": 12,
+   "rating": 4.9,
+   "count": 5372,
    "genres": [
-    "冒險",
+    "模擬",
+    "策略"
+   ],
+   "blurb": "您能平定叛亂嗎？《Plague Inc. (瘟疫公司)》原班人馬再度隆重推出獨具一格而又引人入勝的政治 / 軍事策略模擬遊戲。 戰爭“結束”的宣告終歸蒼白無力。我方為保國家穩定必須謹慎權衡軍事和民生工作之間的優先順序以贏取民心，並時刻防範叛軍篡奪權力的圖謀！ 《Rebel Inc. (反叛公司)》系由“瘟疫公司”開發者親手打造的全新遊戲 — 其前作《Plague Inc. (瘟疫公司)》現已躋身最受歡迎的付費遊戲行列，玩家超過 2 億人次。出色打磨的圖形介面搭配廣受好評的遊玩方式 —《Rebel Inc. (反叛公司)》將為您展現扣人心弦的戰略挑戰 — 其靈感皆來源於現代反叛亂實踐的複雜性和相",
+   "src": "ios_top"
+  },
+  {
+   "platform": "iOS",
+   "rank": 6,
+   "title": "MuseDash",
+   "desc": "TWD 100",
+   "url": "https://apps.apple.com/tw/app/musedash/id1361473095?uo=4",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/81/e9/3b81e957-e549-4918-07d0-31ebe8c5457c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "square": true,
+   "age": 18,
+   "rating": 4.9,
+   "count": 5018,
+   "genres": [
     "音樂"
    ],
-   "blurb": "\"轉身離開之前，別忘了說最後一次再見\" 感動全球千萬人的手機音樂遊戲， 人氣音樂遊戲 Cytus 製作團隊感動鉅獻， 雷亞遊戲原班人馬打造新質感鋼琴演奏遊戲 \"DEEMO\" 從天而降，遺失了過去的少女 孤獨在樹屋世界裡演奏 Piano 的 Deemo 兩人意外的邂逅。 指尖下敲響的琴弦之音， 推開了童話旅程的序幕... 遊戲特色： - 故事曲含免費 歌曲 高達60首，總共收錄超過220首歌曲。 - 隨著遊戲進程解開更多音樂與歌曲，發掘最動人的故事體驗 - 陪著 Deemo 徜徉在現代童話般的美麗劇情中 - 網羅全世界的原創樂師，帶來各種不同風格的鋼琴原創歌曲 - 經典直覺的遊戲系統，體驗最初音",
+   "blurb": "『當戰鬥與演奏間的屏障被打破』 『你可否聽到來自另一個世界的呼喚？』 【 Game Starts Now!! —— 】 你喜歡可愛的美少女角色？ 還是節奏感十足的音樂？ 如果有一個地方可以同時滿足這兩個願望…… 那就是狂拽跑酷和傳統音遊結合的世界 —— 《 Muse Dash 》!! 什麽？！手殘？沒有關系！ 誰說音遊只有照著節奏打才是強者， 打不過就躲亦是一種製勝之道（？） 只要你有 100% 的熱情、勇氣以及……對美少女的愛～ 音樂也好戰鬥也好都是小問題啦！ 【媒體評價】 可愛らしいビジュアルのキャラクターが躍動する、新感覚の2Dアクションスタイルのリズムゲーム ——IGN Japan “",
    "src": "ios_top"
   },
   {
@@ -2689,7 +2727,7 @@
    "platform": "Steam",
    "appid": 730,
    "title": "Counter-Strike 2",
-   "players": 955170,
+   "players": 1123887,
    "peak": 1320202,
    "url": "https://store.steampowered.com/app/730",
    "src": "popular",
@@ -2699,7 +2737,7 @@
    "platform": "Steam",
    "appid": 570,
    "title": "Dota 2",
-   "players": 701363,
+   "players": 831682,
    "peak": 867155,
    "url": "https://store.steampowered.com/app/570",
    "src": "popular",
@@ -2709,7 +2747,7 @@
    "platform": "Steam",
    "appid": 578080,
    "title": "PUBG: BATTLEGROUNDS",
-   "players": 545292,
+   "players": 406829,
    "peak": 842443,
    "url": "https://store.steampowered.com/app/578080",
    "src": "popular",
@@ -2719,7 +2757,7 @@
    "platform": "Steam",
    "appid": 4262460,
    "title": "ROB RUN",
-   "players": 241166,
+   "players": 384822,
    "peak": 410341,
    "url": "https://store.steampowered.com/app/4262460",
    "src": "popular",
@@ -2729,7 +2767,7 @@
    "platform": "Steam",
    "appid": 3419430,
    "title": "Bongo Cat",
-   "players": 135244,
+   "players": 203970,
    "peak": 212916,
    "url": "https://store.steampowered.com/app/3419430",
    "src": "popular",
@@ -2737,11 +2775,11 @@
   },
   {
    "platform": "Steam",
-   "appid": 1172470,
-   "title": "《Apex 英雄》",
-   "players": 127600,
-   "peak": 209205,
-   "url": "https://store.steampowered.com/app/1172470",
+   "appid": 252490,
+   "title": "Rust",
+   "players": 126435,
+   "peak": 135967,
+   "url": "https://store.steampowered.com/app/252490",
    "src": "popular",
    "rank": 6
   },
@@ -2749,7 +2787,7 @@
    "platform": "Steam",
    "appid": 440,
    "title": "Team Fortress 2",
-   "players": 112379,
+   "players": 114375,
    "peak": 123443,
    "url": "https://store.steampowered.com/app/440",
    "src": "popular",
@@ -2757,131 +2795,131 @@
   },
   {
    "platform": "Steam",
-   "appid": 431960,
-   "title": "Wallpaper Engine：桌布引擎",
-   "players": 108140,
-   "peak": 123917,
-   "url": "https://store.steampowered.com/app/431960",
+   "appid": 1172470,
+   "title": "《Apex 英雄》",
+   "players": 107409,
+   "peak": 209205,
+   "url": "https://store.steampowered.com/app/1172470",
    "src": "popular",
    "rank": 8
   },
   {
    "platform": "Steam",
-   "appid": 252490,
-   "title": "Rust",
-   "players": 106236,
-   "peak": 135967,
-   "url": "https://store.steampowered.com/app/252490",
+   "appid": 236390,
+   "title": "War Thunder",
+   "players": 101679,
+   "peak": 117422,
+   "url": "https://store.steampowered.com/app/236390",
    "src": "popular",
    "rank": 9
   },
   {
    "platform": "Steam",
-   "appid": 236390,
-   "title": "War Thunder",
-   "players": 93772,
-   "peak": 117422,
-   "url": "https://store.steampowered.com/app/236390",
+   "appid": 431960,
+   "title": "Wallpaper Engine：桌布引擎",
+   "players": 91436,
+   "peak": 123917,
+   "url": "https://store.steampowered.com/app/431960",
    "src": "popular",
    "rank": 10
   },
   {
    "platform": "Steam",
-   "appid": 2868840,
-   "title": "Slay the Spire 2",
-   "players": 87444,
-   "peak": 122776,
-   "url": "https://store.steampowered.com/app/2868840",
+   "appid": 1938090,
+   "title": "《決勝時刻®》",
+   "players": 84032,
+   "peak": 91438,
+   "url": "https://store.steampowered.com/app/1938090",
    "src": "popular",
    "rank": 11
   },
   {
    "platform": "Steam",
-   "appid": 3240220,
-   "title": "Grand Theft Auto V 強化版",
-   "players": 81954,
-   "peak": 106815,
-   "url": "https://store.steampowered.com/app/3240220",
+   "appid": 230410,
+   "title": "Warframe",
+   "players": 81113,
+   "peak": 91926,
+   "url": "https://store.steampowered.com/app/230410",
    "src": "popular",
    "rank": 12
   },
   {
    "platform": "Steam",
-   "appid": 230410,
-   "title": "Warframe",
-   "players": 77165,
-   "peak": 91926,
-   "url": "https://store.steampowered.com/app/230410",
+   "appid": 2868840,
+   "title": "Slay the Spire 2",
+   "players": 79961,
+   "peak": 122776,
+   "url": "https://store.steampowered.com/app/2868840",
    "src": "popular",
    "rank": 13
   },
   {
    "platform": "Steam",
-   "appid": 413150,
-   "title": "Stardew Valley",
-   "players": 73975,
-   "peak": 105881,
-   "url": "https://store.steampowered.com/app/413150",
+   "appid": 3240220,
+   "title": "Grand Theft Auto V 強化版",
+   "players": 72757,
+   "peak": 106815,
+   "url": "https://store.steampowered.com/app/3240220",
    "src": "popular",
    "rank": 14
   },
   {
    "platform": "Steam",
-   "appid": 1938090,
-   "title": "《決勝時刻®》",
-   "players": 71151,
-   "peak": 91438,
-   "url": "https://store.steampowered.com/app/1938090",
+   "appid": 271590,
+   "title": "Grand Theft Auto V 傳承版",
+   "players": 69201,
+   "peak": 75642,
+   "url": "https://store.steampowered.com/app/271590",
    "src": "popular",
    "rank": 15
   },
   {
    "platform": "Steam",
-   "appid": 1623730,
-   "title": "Palworld / 幻獸帕魯",
-   "players": 68248,
-   "peak": 80202,
-   "url": "https://store.steampowered.com/app/1623730",
+   "appid": 1091500,
+   "title": "Cyberpunk 2077",
+   "players": 66872,
+   "peak": 69291,
+   "url": "https://store.steampowered.com/app/1091500",
    "src": "popular",
    "rank": 16
   },
   {
    "platform": "Steam",
-   "appid": 271590,
-   "title": "Grand Theft Auto V 傳承版",
-   "players": 64904,
-   "peak": 75642,
-   "url": "https://store.steampowered.com/app/271590",
+   "appid": 359550,
+   "title": "《虹彩六號：圍攻行動》",
+   "players": 65680,
+   "peak": 85605,
+   "url": "https://store.steampowered.com/app/359550",
    "src": "popular",
    "rank": 17
   },
   {
    "platform": "Steam",
-   "appid": 3678970,
-   "title": "TBH: 塔斯克巴·英雄",
-   "players": 62399,
-   "peak": 58509,
-   "url": "https://store.steampowered.com/app/3678970",
+   "appid": 413150,
+   "title": "Stardew Valley",
+   "players": 65266,
+   "peak": 105881,
+   "url": "https://store.steampowered.com/app/413150",
    "src": "popular",
    "rank": 18
   },
   {
    "platform": "Steam",
-   "appid": 1174180,
-   "title": "Red Dead Redemption 2",
-   "players": 56563,
-   "peak": 70061,
-   "url": "https://store.steampowered.com/app/1174180",
+   "appid": 1623730,
+   "title": "Palworld / 幻獸帕魯",
+   "players": 64248,
+   "peak": 80202,
+   "url": "https://store.steampowered.com/app/1623730",
    "src": "popular",
    "rank": 19
   },
   {
    "platform": "Steam",
-   "appid": 1091500,
-   "title": "Cyberpunk 2077",
-   "players": 55887,
-   "peak": 69291,
-   "url": "https://store.steampowered.com/app/1091500",
+   "appid": 1174180,
+   "title": "Red Dead Redemption 2",
+   "players": 63930,
+   "peak": 70061,
+   "url": "https://store.steampowered.com/app/1174180",
    "src": "popular",
    "rank": 20
   },
@@ -2889,7 +2927,7 @@
    "platform": "Steam",
    "appid": 4530370,
    "title": "《Football Manager 27》",
-   "players": 53510,
+   "players": 63638,
    "peak": 61176,
    "url": "https://store.steampowered.com/app/4530370",
    "src": "popular",
@@ -2897,11 +2935,11 @@
   },
   {
    "platform": "Steam",
-   "appid": 438100,
-   "title": "VRChat",
-   "players": 45953,
-   "peak": 60283,
-   "url": "https://store.steampowered.com/app/438100",
+   "appid": 3678970,
+   "title": "TBH: 塔斯克巴·英雄",
+   "players": 60746,
+   "peak": 58509,
+   "url": "https://store.steampowered.com/app/3678970",
    "src": "popular",
    "rank": 22
   },
@@ -2909,7 +2947,7 @@
    "platform": "Steam",
    "appid": 4080220,
    "title": "EA SPORTS FC™ 27",
-   "players": 45767,
+   "players": 60711,
    "peak": 65264,
    "url": "https://store.steampowered.com/app/4080220",
    "src": "popular",
@@ -2917,241 +2955,241 @@
   },
   {
    "platform": "Steam",
-   "appid": 1973530,
-   "title": "Limbus Company",
-   "players": 45750,
-   "peak": 58511,
-   "url": "https://store.steampowered.com/app/1973530",
+   "appid": 2767030,
+   "title": "漫威爭鋒",
+   "players": 55985,
+   "peak": 74516,
+   "url": "https://store.steampowered.com/app/2767030",
    "src": "popular",
    "rank": 24
   },
   {
    "platform": "Steam",
-   "appid": 322330,
-   "title": "饑荒聯機版",
-   "players": 44749,
-   "peak": 60663,
-   "url": "https://store.steampowered.com/app/322330",
+   "appid": 227300,
+   "title": "Euro Truck Simulator 2",
+   "players": 53648,
+   "peak": 50213,
+   "url": "https://store.steampowered.com/app/227300",
    "src": "popular",
    "rank": 25
   },
   {
    "platform": "Steam",
-   "appid": 227300,
-   "title": "Euro Truck Simulator 2",
-   "players": 43508,
-   "peak": 50213,
-   "url": "https://store.steampowered.com/app/227300",
+   "appid": 438100,
+   "title": "VRChat",
+   "players": 53013,
+   "peak": 60283,
+   "url": "https://store.steampowered.com/app/438100",
    "src": "popular",
    "rank": 26
   },
   {
    "platform": "Steam",
-   "appid": 4348910,
-   "title": "深空當鋪：可能是偷的 Probably Stolen",
-   "players": 42694,
-   "peak": 49410,
-   "url": "https://store.steampowered.com/app/4348910",
+   "appid": 221100,
+   "title": "DayZ",
+   "players": 52635,
+   "peak": 51587,
+   "url": "https://store.steampowered.com/app/221100",
    "src": "popular",
    "rank": 27
   },
   {
    "platform": "Steam",
-   "appid": 359550,
-   "title": "《虹彩六號：圍攻行動》",
-   "players": 42591,
-   "peak": 85605,
-   "url": "https://store.steampowered.com/app/359550",
+   "appid": 322170,
+   "title": "Geometry Dash",
+   "players": 51704,
+   "peak": 59975,
+   "url": "https://store.steampowered.com/app/322170",
    "src": "popular",
    "rank": 28
   },
   {
    "platform": "Steam",
-   "appid": 1030300,
-   "title": "Hollow Knight: Silksong",
-   "players": 42374,
-   "peak": 58409,
-   "url": "https://store.steampowered.com/app/1030300",
+   "appid": 381210,
+   "title": "Dead by Daylight",
+   "players": 51555,
+   "peak": 56546,
+   "url": "https://store.steampowered.com/app/381210",
    "src": "popular",
    "rank": 29
   },
   {
    "platform": "Steam",
-   "appid": 261550,
-   "title": "Mount & Blade II: Bannerlord",
-   "players": 42209,
-   "peak": 49239,
-   "url": "https://store.steampowered.com/app/261550",
+   "appid": 108600,
+   "title": "Project Zomboid",
+   "players": 51198,
+   "peak": 52835,
+   "url": "https://store.steampowered.com/app/108600",
    "src": "popular",
    "rank": 30
   },
   {
    "platform": "Steam",
-   "appid": 4115450,
-   "title": "影之刃零",
-   "players": 41470,
-   "peak": 55678,
-   "url": "https://store.steampowered.com/app/4115450",
+   "appid": 1086940,
+   "title": "柏德之門3",
+   "players": 49077,
+   "peak": 48816,
+   "url": "https://store.steampowered.com/app/1086940",
    "src": "popular",
    "rank": 31
   },
   {
    "platform": "Steam",
-   "appid": 108600,
-   "title": "Project Zomboid",
-   "players": 41116,
-   "peak": 52835,
-   "url": "https://store.steampowered.com/app/108600",
+   "appid": 1030300,
+   "title": "Hollow Knight: Silksong",
+   "players": 46503,
+   "peak": 58409,
+   "url": "https://store.steampowered.com/app/1030300",
    "src": "popular",
    "rank": 32
   },
   {
    "platform": "Steam",
-   "appid": 1203220,
-   "title": "NARAKA: BLADEPOINT",
-   "players": 40042,
-   "peak": 55816,
-   "url": "https://store.steampowered.com/app/1203220",
+   "appid": 2357570,
+   "title": "《鬥陣特攻®》",
+   "players": 46369,
+   "peak": 53077,
+   "url": "https://store.steampowered.com/app/2357570",
    "src": "popular",
    "rank": 33
   },
   {
    "platform": "Steam",
-   "appid": 394360,
-   "title": "Hearts of Iron IV",
-   "players": 39979,
-   "peak": 51186,
-   "url": "https://store.steampowered.com/app/394360",
+   "appid": 1366800,
+   "title": "Crosshair X",
+   "players": 44382,
+   "peak": 46819,
+   "url": "https://store.steampowered.com/app/1366800",
    "src": "popular",
    "rank": 34
   },
   {
    "platform": "Steam",
-   "appid": 381210,
-   "title": "Dead by Daylight",
-   "players": 39315,
-   "peak": 56546,
-   "url": "https://store.steampowered.com/app/381210",
+   "appid": 2399830,
+   "title": "方舟: 生存飛升",
+   "players": 43200,
+   "peak": 39770,
+   "url": "https://store.steampowered.com/app/2399830",
    "src": "popular",
    "rank": 35
   },
   {
    "platform": "Steam",
-   "appid": 322170,
-   "title": "Geometry Dash",
-   "players": 38274,
-   "peak": 59975,
-   "url": "https://store.steampowered.com/app/322170",
+   "appid": 1808500,
+   "title": "ARC Raiders",
+   "players": 43055,
+   "peak": 46614,
+   "url": "https://store.steampowered.com/app/1808500",
    "src": "popular",
    "rank": 36
   },
   {
    "platform": "Steam",
-   "appid": 2767030,
-   "title": "漫威爭鋒",
-   "players": 36684,
-   "peak": 74516,
-   "url": "https://store.steampowered.com/app/2767030",
+   "appid": 394360,
+   "title": "Hearts of Iron IV",
+   "players": 42888,
+   "peak": 51186,
+   "url": "https://store.steampowered.com/app/394360",
    "src": "popular",
    "rank": 37
   },
   {
    "platform": "Steam",
-   "appid": 1086940,
-   "title": "柏德之門3",
-   "players": 36627,
-   "peak": 48816,
-   "url": "https://store.steampowered.com/app/1086940",
+   "appid": 2300320,
+   "title": "Farming Simulator 25",
+   "players": 41694,
+   "peak": 37080,
+   "url": "https://store.steampowered.com/app/2300320",
    "src": "popular",
    "rank": 38
   },
   {
    "platform": "Steam",
-   "appid": 221100,
-   "title": "DayZ",
-   "players": 36562,
-   "peak": 51587,
-   "url": "https://store.steampowered.com/app/221100",
+   "appid": 261550,
+   "title": "Mount & Blade II: Bannerlord",
+   "players": 38078,
+   "peak": 49239,
+   "url": "https://store.steampowered.com/app/261550",
    "src": "popular",
    "rank": 39
   },
   {
    "platform": "Steam",
-   "appid": 105600,
-   "title": "Terraria",
-   "players": 36219,
-   "peak": 48832,
-   "url": "https://store.steampowered.com/app/105600",
+   "appid": 1867240,
+   "title": "WARDOGS",
+   "players": 37802,
+   "peak": 44021,
+   "url": "https://store.steampowered.com/app/1867240",
    "src": "popular",
    "rank": 40
   },
   {
    "platform": "Steam",
-   "appid": 2399830,
-   "title": "方舟: 生存飛升",
-   "players": 35660,
-   "peak": 39770,
-   "url": "https://store.steampowered.com/app/2399830",
+   "appid": 553850,
+   "title": "HELLDIVERS™ 2",
+   "players": 36844,
+   "peak": 50391,
+   "url": "https://store.steampowered.com/app/553850",
    "src": "popular",
    "rank": 41
   },
   {
    "platform": "Steam",
-   "appid": 1366800,
-   "title": "Crosshair X",
-   "players": 35243,
-   "peak": 46819,
-   "url": "https://store.steampowered.com/app/1366800",
+   "appid": 1245620,
+   "title": "艾爾登法環",
+   "players": 36330,
+   "peak": 41359,
+   "url": "https://store.steampowered.com/app/1245620",
    "src": "popular",
    "rank": 42
   },
   {
    "platform": "Steam",
-   "appid": 289070,
-   "title": "Sid Meier’s Civilization® VI",
-   "players": 34900,
-   "peak": 42667,
-   "url": "https://store.steampowered.com/app/289070",
+   "appid": 892970,
+   "title": "Valheim",
+   "players": 35864,
+   "peak": 39006,
+   "url": "https://store.steampowered.com/app/892970",
    "src": "popular",
    "rank": 43
   },
   {
    "platform": "Steam",
-   "appid": 1245620,
-   "title": "艾爾登法環",
-   "players": 33686,
-   "peak": 41359,
-   "url": "https://store.steampowered.com/app/1245620",
+   "appid": 105600,
+   "title": "Terraria",
+   "players": 35764,
+   "peak": 48832,
+   "url": "https://store.steampowered.com/app/105600",
    "src": "popular",
    "rank": 44
   },
   {
    "platform": "Steam",
-   "appid": 2357570,
-   "title": "《鬥陣特攻®》",
-   "players": 32838,
-   "peak": 53077,
-   "url": "https://store.steampowered.com/app/2357570",
+   "appid": 289070,
+   "title": "Sid Meier’s Civilization® VI",
+   "players": 35432,
+   "peak": 42667,
+   "url": "https://store.steampowered.com/app/289070",
    "src": "popular",
    "rank": 45
   },
   {
    "platform": "Steam",
-   "appid": 1818450,
-   "title": "STALZONE",
-   "players": 32556,
-   "peak": 36613,
-   "url": "https://store.steampowered.com/app/1818450",
+   "appid": 4348910,
+   "title": "深空當鋪：可能是偷的 Probably Stolen",
+   "players": 34858,
+   "peak": 49410,
+   "url": "https://store.steampowered.com/app/4348910",
    "src": "popular",
    "rank": 46
   },
   {
    "platform": "Steam",
-   "appid": 250900,
-   "title": "The Binding of Isaac: Rebirth",
-   "players": 32409,
-   "peak": 39382,
-   "url": "https://store.steampowered.com/app/250900",
+   "appid": 292030,
+   "title": "巫師3：狂獵 — 重製版",
+   "players": 34799,
+   "peak": 32666,
+   "url": "https://store.steampowered.com/app/292030",
    "src": "popular",
    "rank": 47
   }
@@ -3721,17 +3759,6 @@
  "lows": [
   {
    "platform": "Steam",
-   "title": "1000xRESIST",
-   "appid": 1675830,
-   "pct": 50,
-   "ratio": 0.5,
-   "score": 0.7,
-   "reviews": 0,
-   "desc": "-50%  TWD 164(原價 328)",
-   "url": "https://store.steampowered.com/app/1675830"
-  },
-  {
-   "platform": "Steam",
    "title": "Circle Empires",
    "appid": 834740,
    "pct": 80,
@@ -3743,14 +3770,36 @@
   },
   {
    "platform": "Steam",
-   "title": "Kingdom Come: Deliverance II",
-   "appid": 1771300,
-   "pct": 70,
-   "ratio": 0.89,
+   "title": "雙人成行",
+   "appid": 1426210,
+   "pct": 80,
+   "ratio": 0.83,
    "score": 0.7,
    "reviews": 0,
-   "desc": "-70%  TWD 526(原價 1,755)",
-   "url": "https://store.steampowered.com/app/1771300"
+   "desc": "-80%  TWD 219(原價 1,099)",
+   "url": "https://store.steampowered.com/app/1426210"
+  },
+  {
+   "platform": "Steam",
+   "title": "Cyberpunk 2077",
+   "appid": 1091500,
+   "pct": 70,
+   "ratio": 0.8,
+   "score": 0.7,
+   "reviews": 0,
+   "desc": "-70%  TWD 479(原價 1,599)",
+   "url": "https://store.steampowered.com/app/1091500"
+  },
+  {
+   "platform": "Steam",
+   "title": "雙影奇境",
+   "appid": 2001120,
+   "pct": 40,
+   "ratio": 0.9,
+   "score": 0.7,
+   "reviews": 0,
+   "desc": "-40%  TWD 899(原價 1,499)",
+   "url": "https://store.steampowered.com/app/2001120"
   },
   {
    "platform": "Steam",
@@ -3765,17 +3814,6 @@
   },
   {
    "platform": "Steam",
-   "title": "空戰奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
-   "appid": 2288340,
-   "pct": 30,
-   "ratio": 0.99,
-   "score": 0.7,
-   "reviews": 0,
-   "desc": "-30%  TWD 1,393(原價 1,990)",
-   "url": "https://store.steampowered.com/app/2288340"
-  },
-  {
-   "platform": "Steam",
    "title": "黑神話：悟空",
    "appid": 2358720,
    "pct": 30,
@@ -3784,6 +3822,17 @@
    "reviews": 0,
    "desc": "-30%  TWD 896(原價 1,280)",
    "url": "https://store.steampowered.com/app/2358720"
+  },
+  {
+   "platform": "Steam",
+   "title": "空戰奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
+   "appid": 2288340,
+   "pct": 30,
+   "ratio": 0.99,
+   "score": 0.7,
+   "reviews": 0,
+   "desc": "-30%  TWD 1,393(原價 1,990)",
+   "url": "https://store.steampowered.com/app/2288340"
   },
   {
    "platform": "Steam",
@@ -3798,14 +3847,14 @@
   },
   {
    "platform": "Steam",
-   "title": "Forza Horizon 6",
-   "appid": 2483190,
-   "pct": 25,
-   "ratio": 0.86,
+   "title": "1000xRESIST",
+   "appid": 1675830,
+   "pct": 50,
+   "ratio": 0.5,
    "score": 0.7,
    "reviews": 0,
-   "desc": "-25%  TWD 1,492(原價 1,990)",
-   "url": "https://store.steampowered.com/app/2483190"
+   "desc": "-50%  TWD 164(原價 328)",
+   "url": "https://store.steampowered.com/app/1675830"
   },
   {
    "platform": "Steam",
@@ -3908,17 +3957,6 @@
   },
   {
    "platform": "Steam",
-   "title": "Cyberpunk 2077",
-   "appid": 1091500,
-   "pct": 70,
-   "ratio": 0.8,
-   "score": 0.7,
-   "reviews": 0,
-   "desc": "-70%  TWD 479(原價 1,599)",
-   "url": "https://store.steampowered.com/app/1091500"
-  },
-  {
-   "platform": "Steam",
    "title": "《Football Manager 27》",
    "appid": 4530370,
    "pct": 20,
@@ -3941,25 +3979,14 @@
   },
   {
    "platform": "Steam",
-   "title": "深空當鋪：可能是偷的 Probably Stolen",
-   "appid": 4348910,
-   "pct": 10,
-   "ratio": 0.53,
+   "title": "DayZ",
+   "appid": 221100,
+   "pct": 55,
+   "ratio": 0.9,
    "score": 0.7,
    "reviews": 0,
-   "desc": "-10%  TWD 251(原價 279)",
-   "url": "https://store.steampowered.com/app/4348910"
-  },
-  {
-   "platform": "Steam",
-   "title": "Hollow Knight: Silksong",
-   "appid": 1030300,
-   "pct": 25,
-   "ratio": 0.5,
-   "score": 0.7,
-   "reviews": 0,
-   "desc": "-25%  TWD 246(原價 328)",
-   "url": "https://store.steampowered.com/app/1030300"
+   "desc": "-55%  TWD 674(原價 1,499)",
+   "url": "https://store.steampowered.com/app/221100"
   },
   {
    "platform": "Steam",
@@ -3974,14 +4001,14 @@
   },
   {
    "platform": "Steam",
-   "title": "DayZ",
-   "appid": 221100,
-   "pct": 55,
-   "ratio": 0.9,
+   "title": "Hollow Knight: Silksong",
+   "appid": 1030300,
+   "pct": 25,
+   "ratio": 0.5,
    "score": 0.7,
    "reviews": 0,
-   "desc": "-55%  TWD 674(原價 1,499)",
-   "url": "https://store.steampowered.com/app/221100"
+   "desc": "-25%  TWD 246(原價 328)",
+   "url": "https://store.steampowered.com/app/1030300"
   },
   {
    "platform": "Steam",
@@ -3993,6 +4020,39 @@
    "reviews": 0,
    "desc": "-75%  TWD 365(原價 1,460)",
    "url": "https://store.steampowered.com/app/2399830"
+  },
+  {
+   "platform": "Steam",
+   "title": "ARC Raiders",
+   "appid": 1808500,
+   "pct": 50,
+   "ratio": 0.97,
+   "score": 0.7,
+   "reviews": 0,
+   "desc": "-50%  TWD 645(原價 1,290)",
+   "url": "https://store.steampowered.com/app/1808500"
+  },
+  {
+   "platform": "Steam",
+   "title": "WARDOGS",
+   "appid": 1867240,
+   "pct": 20,
+   "ratio": 0.74,
+   "score": 0.7,
+   "reviews": 0,
+   "desc": "-20%  TWD 668(原價 835)",
+   "url": "https://store.steampowered.com/app/1867240"
+  },
+  {
+   "platform": "Steam",
+   "title": "深空當鋪：可能是偷的 Probably Stolen",
+   "appid": 4348910,
+   "pct": 10,
+   "ratio": 0.53,
+   "score": 0.7,
+   "reviews": 0,
+   "desc": "-10%  TWD 251(原價 279)",
+   "url": "https://store.steampowered.com/app/4348910"
   },
   {
    "platform": "Steam",
@@ -4427,16 +4487,16 @@
   "steam_new": 20,
   "steam_soon": 10,
   "ios_free": 0,
-  "ios_deals": 31,
+  "ios_deals": 34,
   "ios_news": 8,
   "ios_news_tw": 8,
   "android_news": 8,
   "popular": 50,
   "dlc": 40,
   "cheapshark_pool": 120,
-  "gamerpower": 9,
+  "gamerpower": 8,
   "steam_free": 0,
-  "steam_ftk": 4,
+  "steam_ftk": 3,
   "cheapshark_free": 0,
   "manual_free": 0,
   "ios_top": 10,
@@ -4455,9 +4515,9 @@
    "src": "gamerpower"
   }
  ],
- "updated": "2026-12-20T11:34:32+00:00",
+ "updated": "2026-12-20T16:39:21+00:00",
  "errors": [
   "ios_news: RuntimeError: HTTP 503 [cloudflare] <!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" cont @ https://toucharcade.com/feed/",
-  "cheapshark_details: HTTP 404 [cloudflare] [] @ https://www.cheapshark.com/api/1.0/games(共 21 筆)"
+  "cheapshark_details: HTTP 404 [cloudflare] [] @ https://www.cheapshark.com/api/1.0/games(共 14 筆)"
  ]
 }
