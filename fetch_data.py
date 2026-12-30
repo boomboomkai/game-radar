@@ -116,16 +116,22 @@ def epic_promo_titles(country):
     return {norm(e["title"]) for e in json.loads(get(url))["data"]["Catalog"]["searchStore"]["elements"]}
 
 
+def epic_gp_titles(items):
+    """GamerPower 提供的 Epic 限免(不是 Epic 台灣官方清單來的)"""
+    return {norm(i["title"]) for i in items if i.get("src") == "gamerpower" and "Epic" in (i.get("platforms") or [])}
+
+
 def epic_tw_check(items):
     """比對 GamerPower 的 Epic 限免和 Epic 官方的限免清單,回傳 (確定鎖區, 無法確認):
     - 確定鎖區:美國清單有、台灣沒有(例如 Mark of the Deep,台灣商店頁顯示「未在你所在的地區中開放」)→ 不顯示
-    - 無法確認:兩邊都沒有(發行商自辦的活動,例如 Contractor: The Clean Up Part 2)→ 保留,網頁標示「台灣地區可能不適用」"""
-    cand = {norm(i["title"]) for i in items if i.get("src") == "gamerpower" and "Epic" in (i.get("platforms") or [])}
+    - 無法確認:兩邊都沒有(發行商自辦的活動,例如 Contractor: The Clean Up Part 2)→ 保留,網頁標示「台灣地區可能不適用」
+    - 台灣清單是空的:可能當天的遊戲沒有在台灣送(例如 The Survivalists),也可能是 Epic 暫時出錯 → 全部當作無法確認"""
+    cand = epic_gp_titles(items)
     if not cand:
         return set(), set()
     us, tw = epic_promo_titles("US"), epic_promo_titles("TW")
     if not tw:
-        raise ValueError("台灣的 Epic 清單是空的,這次不判斷鎖區")
+        return set(), cand
     return {n for n in cand if n in us and n not in tw}, {n for n in cand if n not in us and n not in tw}
 
 
@@ -1494,12 +1500,13 @@ def main():
     new["soon"] = [i for i in new["soon"] if not_released(i, today_tpe)]   # 來源暫時失敗而沿用舊資料時,舊清單可能已有過期項目
     try:
         locked, unsure = epic_tw_check(new["free"])
-        new["free"] = [i for i in new["free"] if norm(i["title"]) not in locked]
-        for i in new["free"]:
-            if norm(i["title"]) in unsure:
-                i["tw_warn"] = True
-    except Exception as ex:
+    except Exception as ex:   # 查不到官方清單時寧可多標示:沒標示的會被自動發到 Threads
         errors.append(f"epic_region: {type(ex).__name__}: {ex}")
+        locked, unsure = set(), epic_gp_titles(new["free"])
+    new["free"] = [i for i in new["free"] if norm(i["title"]) not in locked]
+    for i in new["free"]:
+        if norm(i["title"]) in unsure:
+            i["tw_warn"] = True
     try:
         fails = enrich(new)
         if fails:
